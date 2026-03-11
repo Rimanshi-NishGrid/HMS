@@ -1,0 +1,362 @@
+{
+  "info": {
+    "name": "HMS Backend - Complete API Collection",
+    "description": "Complete API collection for Hospital Management System. IMPORTANT: Run Login first to get JWT token. All other APIs require Bearer token. Total: ~150 endpoints across 21 modules.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [{"key": "token", "value": "{{auth_token}}", "type": "string"}]
+  },
+  "item": [
+    {
+      "name": "1. Auth",
+      "item": [
+        {
+          "name": "Login",
+          "event": [{"listen": "test", "script": {"exec": ["var json = pm.response.json();", "if (json.success && json.data && json.data.token) {", "    pm.environment.set('auth_token', json.data.token);", "    console.log('Token saved! Use other APIs now.');", "}"], "type": "text/javascript"}}],
+          "request": {
+            "auth": {"type": "noauth"},
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {"mode": "raw", "raw": "{\n  \"username\": \"admin\",\n  \"password\": \"admin1234\"\n}"},
+            "url": "{{base_url}}/api/auth/login"
+          }
+        },
+        {
+          "name": "Auth Test",
+          "request": {"auth": {"type": "noauth"}, "method": "GET", "url": "{{base_url}}/api/auth/test"}
+        }
+      ]
+    },
+    {
+      "name": "1.5. Roles",
+      "item": [
+        {
+          "name": "Get All Roles",
+          "request": {"method": "GET", "url": "{{base_url}}/api/roles"}
+        },
+        {
+          "name": "Get Role by ID",
+          "request": {"method": "GET", "url": "{{base_url}}/api/roles/{{role_id}}"}
+        }
+      ]
+    },
+    {
+      "name": "1.6. Hospitals",
+      "item": [
+        {
+          "name": "Get All Hospitals",
+          "request": {"method": "GET", "url": "{{base_url}}/api/hospitals"}
+        },
+        {
+          "name": "Get Hospital by ID",
+          "request": {"method": "GET", "url": "{{base_url}}/api/hospitals/{{hospital_id}}"}
+        }
+      ]
+    },
+    {
+      "name": "2. Patients",
+      "item": [
+        {"name": "Register Patient", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"firstName\": \"John\",\n  \"lastName\": \"Doe\",\n  \"dateOfBirth\": \"1990-01-01\",\n  \"gender\": \"MALE\",\n  \"bloodGroup\": \"O+\",\n  \"phone\": \"9876543210\",\n  \"email\": \"john@example.com\",\n  \"address\": \"123 Main St\",\n  \"city\": \"Mumbai\",\n  \"state\": \"Maharashtra\",\n  \"pincode\": \"400001\",\n  \"emergencyContactName\": \"Jane Doe\",\n  \"emergencyContactPhone\": \"9876543299\",\n  \"password\": \"patient123\"\n}"}, "url": "{{base_url}}/api/patients?hospitalId={{hospital_id}}"}},
+        {"name": "Get All Patients", "request": {"method": "GET", "url": "{{base_url}}/api/patients?hospitalId={{hospital_id}}"}},
+        {"name": "Get Patient by ID", "request": {"method": "GET", "url": "{{base_url}}/api/patients/{{patient_id}}"}},
+        {"name": "Get Patient by UHID", "request": {"method": "GET", "url": "{{base_url}}/api/patients/uhid/HOSP001-PT0001"}},
+        {"name": "Search Patients", "request": {"method": "GET", "url": "{{base_url}}/api/patients/search?hospitalId={{hospital_id}}&query=John"}},
+        {"name": "Update Patient", "request": {"method": "PUT", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"firstName\": \"John\",\n  \"lastName\": \"Doe Updated\",\n  \"dateOfBirth\": \"1990-01-01\",\n  \"gender\": \"MALE\",\n  \"bloodGroup\": \"O+\",\n  \"phone\": \"9876543210\",\n  \"email\": \"john.updated@example.com\",\n  \"address\": \"456 Updated St\",\n  \"city\": \"Mumbai\",\n  \"state\": \"Maharashtra\",\n  \"pincode\": \"400002\",\n  \"emergencyContactName\": \"Jane Doe\",\n  \"emergencyContactPhone\": \"9876543299\"\n}"}, "url": "{{base_url}}/api/patients/{{patient_id}}"}},
+        {"name": "Delete Patient", "request": {"method": "DELETE", "url": "{{base_url}}/api/patients/{{patient_id}}"}},
+        {"name": "Get Patient Count", "request": {"method": "GET", "url": "{{base_url}}/api/patients/count?hospitalId={{hospital_id}}"}}
+      ]
+    },
+    {
+      "name": "3. Users",
+      "item": [
+        {"name": "Create Doctor User", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"username\": \"dr.smith\",\n  \"email\": \"smith@hospital.com\",\n  \"password\": \"doctor123\",\n  \"firstName\": \"John\",\n  \"lastName\": \"Smith\",\n  \"mobile\": \"9876543211\",\n  \"status\": \"ACTIVE\",\n  \"roleNames\": [\"DOCTOR\"]\n}"}, "url": "{{base_url}}/api/users?hospitalId={{hospital_id}}"}},
+        {"name": "Create Nurse User", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"username\": \"nurse.mary\",\n  \"email\": \"mary@hospital.com\",\n  \"password\": \"nurse123\",\n  \"firstName\": \"Mary\",\n  \"lastName\": \"Johnson\",\n  \"mobile\": \"9876543288\",\n  \"status\": \"ACTIVE\",\n  \"roleNames\": [\"NURSE\"]\n}"}, "url": "{{base_url}}/api/users?hospitalId={{hospital_id}}"}},
+        {"name": "Create Reception User", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"username\": \"reception.bob\",\n  \"email\": \"bob@hospital.com\",\n  \"password\": \"reception123\",\n  \"firstName\": \"Bob\",\n  \"lastName\": \"Williams\",\n  \"mobile\": \"9876543277\",\n  \"status\": \"ACTIVE\",\n  \"roleNames\": [\"RECEPTION\"]\n}"}, "url": "{{base_url}}/api/users?hospitalId={{hospital_id}}"}},
+        {"name": "Create Lab Technician User", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"username\": \"lab.tech\",\n  \"email\": \"lab@hospital.com\",\n  \"password\": \"lab123\",\n  \"firstName\": \"Lab\",\n  \"lastName\": \"Technician\",\n  \"mobile\": \"9876543266\",\n  \"status\": \"ACTIVE\",\n  \"roleNames\": [\"LAB_TECHNICIAN\"]\n}"}, "url": "{{base_url}}/api/users?hospitalId={{hospital_id}}"}},
+        {"name": "Create Pharmacist User", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"username\": \"pharmacist.alice\",\n  \"email\": \"alice@hospital.com\",\n  \"password\": \"pharma123\",\n  \"firstName\": \"Alice\",\n  \"lastName\": \"Brown\",\n  \"mobile\": \"9876543244\",\n  \"status\": \"ACTIVE\",\n  \"roleNames\": [\"PHARMACIST\"]\n}"}, "url": "{{base_url}}/api/users?hospitalId={{hospital_id}}"}},
+        {"name": "Get All Users", "request": {"method": "GET", "url": "{{base_url}}/api/users?hospitalId={{hospital_id}}"}},
+        {"name": "Get User by ID", "request": {"method": "GET", "url": "{{base_url}}/api/users/{{user_id}}"}},
+        {"name": "Get Users by Role (DOCTOR)", "request": {"method": "GET", "url": "{{base_url}}/api/users/role/DOCTOR?hospitalId={{hospital_id}}"}},
+        {"name": "Update User", "request": {"method": "PUT", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"username\": \"dr.smith\",\n  \"email\": \"smith.updated@hospital.com\",\n  \"password\": \"newpassword123\",\n  \"firstName\": \"John\",\n  \"lastName\": \"Smith Updated\",\n  \"mobile\": \"9876543211\",\n  \"status\": \"ACTIVE\",\n  \"roleNames\": [\"DOCTOR\"]\n}"}, "url": "{{base_url}}/api/users/{{user_id}}"}},
+        {"name": "Delete User", "request": {"method": "DELETE", "url": "{{base_url}}/api/users/{{user_id}}"}}
+      ]
+    },
+    {
+      "name": "4. Doctors",
+      "item": [
+        {"name": "Create Doctor Profile", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"userId\": 2,\n  \"specialization\": \"General Physician\",\n  \"qualification\": \"MBBS, MD\",\n  \"experienceYears\": 10,\n  \"consultationFee\": 500,\n  \"registrationNumber\": \"REG123456\",\n  \"isAvailable\": true,\n  \"maxAppointmentsPerDay\": 20\n}"}, "url": "{{base_url}}/api/doctors"}},
+        {"name": "Get All Doctors", "request": {"method": "GET", "url": "{{base_url}}/api/doctors?hospitalId={{hospital_id}}"}},
+        {"name": "Get Doctor by ID", "request": {"method": "GET", "url": "{{base_url}}/api/doctors/{{doctor_id}}"}},
+        {"name": "Get Doctors by Specialization", "request": {"method": "GET", "url": "{{base_url}}/api/doctors/specialization/General%20Physician"}},
+        {"name": "Update Doctor", "request": {"method": "PUT", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"userId\": 2,\n  \"specialization\": \"Cardiology\",\n  \"qualification\": \"MBBS, MD, DM\",\n  \"experienceYears\": 12,\n  \"consultationFee\": 800,\n  \"registrationNumber\": \"REG123456\",\n  \"isAvailable\": true,\n  \"maxAppointmentsPerDay\": 15\n}"}, "url": "{{base_url}}/api/doctors/{{doctor_id}}"}},
+        {"name": "Delete Doctor", "request": {"method": "DELETE", "url": "{{base_url}}/api/doctors/{{doctor_id}}"}}
+      ]
+    },
+    {
+      "name": "4b. Doctor Schedules",
+      "item": [
+        {"name": "Create Schedule (Monday)", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"doctorId\": 1,\n  \"dayOfWeek\": \"MONDAY\",\n  \"startTime\": \"09:00\",\n  \"endTime\": \"17:00\",\n  \"slotDurationMinutes\": 15,\n  \"isActive\": true\n}"}, "url": "{{base_url}}/api/doctors/schedules"}},
+        {"name": "Create Schedule (Tuesday)", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"doctorId\": 1,\n  \"dayOfWeek\": \"TUESDAY\",\n  \"startTime\": \"09:00\",\n  \"endTime\": \"17:00\",\n  \"slotDurationMinutes\": 15,\n  \"isActive\": true\n}"}, "url": "{{base_url}}/api/doctors/schedules"}},
+        {"name": "Create Schedule (Wednesday)", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"doctorId\": 1,\n  \"dayOfWeek\": \"WEDNESDAY\",\n  \"startTime\": \"09:00\",\n  \"endTime\": \"17:00\",\n  \"slotDurationMinutes\": 15,\n  \"isActive\": true\n}"}, "url": "{{base_url}}/api/doctors/schedules"}},
+        {"name": "Create Schedule (Thursday)", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"doctorId\": 1,\n  \"dayOfWeek\": \"THURSDAY\",\n  \"startTime\": \"09:00\",\n  \"endTime\": \"17:00\",\n  \"slotDurationMinutes\": 15,\n  \"isActive\": true\n}"}, "url": "{{base_url}}/api/doctors/schedules"}},
+        {"name": "Create Schedule (Friday)", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"doctorId\": 1,\n  \"dayOfWeek\": \"FRIDAY\",\n  \"startTime\": \"09:00\",\n  \"endTime\": \"17:00\",\n  \"slotDurationMinutes\": 15,\n  \"isActive\": true\n}"}, "url": "{{base_url}}/api/doctors/schedules"}},
+        {"name": "Get Schedules by Doctor", "request": {"method": "GET", "url": "{{base_url}}/api/doctors/schedules/doctor/{{doctor_id}}"}},
+        {"name": "Update Schedule", "request": {"method": "PUT", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"doctorId\": 1,\n  \"dayOfWeek\": \"MONDAY\",\n  \"startTime\": \"09:00\",\n  \"endTime\": \"18:00\",\n  \"slotDurationMinutes\": 15,\n  \"isActive\": true\n}"}, "url": "{{base_url}}/api/doctors/schedules/1"}},
+        {"name": "Delete Schedule", "request": {"method": "DELETE", "url": "{{base_url}}/api/doctors/schedules/1"}}
+      ]
+    },
+    {
+      "name": "5. Appointments",
+      "item": [
+        {"name": "Book Appointment", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"patientId\": 1,\n  \"doctorId\": 1,\n  \"appointmentDate\": \"2026-02-23\",\n  \"appointmentTime\": \"09:00\",\n  \"appointmentType\": \"CONSULTATION\",\n  \"chiefComplaint\": \"Fever and cough\",\n  \"notes\": \"First visit\"\n}"}, "url": "{{base_url}}/api/appointments"}},
+        {"name": "Get All Appointments", "request": {"method": "GET", "url": "{{base_url}}/api/appointments?hospitalId={{hospital_id}}"}},
+        {"name": "Get Appointment by ID", "request": {"method": "GET", "url": "{{base_url}}/api/appointments/{{appointment_id}}"}},
+        {"name": "Get Appointments by Doctor", "request": {"method": "GET", "url": "{{base_url}}/api/appointments/doctor/{{doctor_id}}?date=2026-02-23"}},
+        {"name": "Get Appointments by Patient", "request": {"method": "GET", "url": "{{base_url}}/api/appointments/patient/{{patient_id}}"}},
+        {"name": "Get Available Slots", "request": {"method": "GET", "url": "{{base_url}}/api/appointments/available-slots?doctorId={{doctor_id}}&date=2026-02-23"}},
+        {"name": "Update Status (CONFIRMED)", "request": {"method": "PATCH", "url": "{{base_url}}/api/appointments/{{appointment_id}}/status?status=CONFIRMED"}},
+        {"name": "Update Status (IN_PROGRESS)", "request": {"method": "PATCH", "url": "{{base_url}}/api/appointments/{{appointment_id}}/status?status=IN_PROGRESS"}},
+        {"name": "Update Status (COMPLETED)", "request": {"method": "PATCH", "url": "{{base_url}}/api/appointments/{{appointment_id}}/status?status=COMPLETED"}},
+        {"name": "Update Status (NO_SHOW)", "request": {"method": "PATCH", "url": "{{base_url}}/api/appointments/{{appointment_id}}/status?status=NO_SHOW"}},
+        {"name": "Cancel Appointment", "request": {"method": "DELETE", "url": "{{base_url}}/api/appointments/{{appointment_id}}?reason=Patient%20requested%20cancellation"}}
+      ]
+    },
+    {
+      "name": "6. Departments",
+      "item": [
+        {"name": "Get All Departments", "request": {"method": "GET", "url": "{{base_url}}/api/departments"}},
+        {"name": "Get Active Departments", "request": {"method": "GET", "url": "{{base_url}}/api/departments/active"}},
+        {"name": "Get Department by ID", "request": {"method": "GET", "url": "{{base_url}}/api/departments/1"}}
+      ]
+    },
+    {
+      "name": "7. Sub-Admins",
+      "item": [
+        {"name": "Create Sub Admin (Pharmacy)", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"username\": \"pharmacy.admin\",\n  \"email\": \"pharmacy@hospital.com\",\n  \"password\": \"pharmacy123\",\n  \"firstName\": \"Pharmacy\",\n  \"lastName\": \"Admin\",\n  \"mobile\": \"9876543255\",\n  \"departments\": [\n    {\"departmentCode\": \"PHARMACY\", \"canCreate\": true, \"canUpdate\": true, \"canDelete\": false}\n  ]\n}"}, "url": "{{base_url}}/api/sub-admins?superAdminId={{super_admin_id}}&hospitalId={{hospital_id}}"}},
+        {"name": "Create Sub Admin (Lab)", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"username\": \"lab.admin\",\n  \"email\": \"lab.admin@hospital.com\",\n  \"password\": \"labadmin123\",\n  \"firstName\": \"Lab\",\n  \"lastName\": \"Admin\",\n  \"mobile\": \"9876543233\",\n  \"departments\": [\n    {\"departmentCode\": \"LAB\", \"canCreate\": true, \"canUpdate\": true, \"canDelete\": false}\n  ]\n}"}, "url": "{{base_url}}/api/sub-admins?superAdminId={{super_admin_id}}&hospitalId={{hospital_id}}"}},
+        {"name": "Get All Sub Admins", "request": {"method": "GET", "url": "{{base_url}}/api/sub-admins?hospitalId={{hospital_id}}"}},
+        {"name": "Get Sub Admin Departments", "request": {"method": "GET", "url": "{{base_url}}/api/sub-admins/2/departments"}},
+        {"name": "Update Sub Admin Departments", "request": {"method": "PUT", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "[\n  {\"departmentCode\": \"PHARMACY\", \"canCreate\": true, \"canUpdate\": true, \"canDelete\": false},\n  {\"departmentCode\": \"LAB\", \"canCreate\": true, \"canUpdate\": false, \"canDelete\": false}\n]"}, "url": "{{base_url}}/api/sub-admins/2/departments?superAdminId={{super_admin_id}}"}},
+        {"name": "Delete Sub Admin", "request": {"method": "DELETE", "url": "{{base_url}}/api/sub-admins/2?superAdminId={{super_admin_id}}"}}
+      ]
+    },
+    {
+      "name": "8. Deletion Requests",
+      "item": [
+        {"name": "Create Deletion Request", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"entityType\": \"PATIENT\",\n  \"entityId\": 1,\n  \"departmentCode\": \"RECEPTION\",\n  \"reason\": \"Duplicate registration - patient requested removal\",\n  \"entitySnapshot\": {\"uhid\": \"HOSP001-PT0001\", \"name\": \"John Doe\"}\n}"}, "url": "{{base_url}}/api/deletion-requests?userId=2"}},
+        {"name": "Get Pending Requests", "request": {"method": "GET", "url": "{{base_url}}/api/deletion-requests/pending"}},
+        {"name": "Get My Requests", "request": {"method": "GET", "url": "{{base_url}}/api/deletion-requests/my-requests?userId=2"}},
+        {"name": "Get Request by ID", "request": {"method": "GET", "url": "{{base_url}}/api/deletion-requests/{{deletion_request_id}}"}},
+        {"name": "Approve Request", "request": {"method": "PATCH", "url": "{{base_url}}/api/deletion-requests/{{deletion_request_id}}/approve?superAdminId={{super_admin_id}}&comments=Approved%20for%20deletion"}},
+        {"name": "Reject Request", "request": {"method": "PATCH", "url": "{{base_url}}/api/deletion-requests/{{deletion_request_id}}/reject?superAdminId={{super_admin_id}}&reason=Entity%20is%20required%20for%20audit"}},
+        {"name": "Get Pending Count", "request": {"method": "GET", "url": "{{base_url}}/api/deletion-requests/pending-count"}}
+      ]
+    },
+    {
+      "name": "9. Medicines",
+      "item": [
+        {"name": "Get All Medicines", "request": {"method": "GET", "url": "{{base_url}}/api/medicines"}},
+        {"name": "Get Medicine by ID", "request": {"method": "GET", "url": "{{base_url}}/api/medicines/{{medicine_id}}"}},
+        {"name": "Search Medicines", "request": {"method": "GET", "url": "{{base_url}}/api/medicines/search?query=Paracetamol"}},
+        {"name": "Get Medicine by Code", "request": {"method": "GET", "url": "{{base_url}}/api/medicines/code/MED001"}},
+        {"name": "Get Low Stock Medicines", "request": {"method": "GET", "url": "{{base_url}}/api/medicines/low-stock"}}
+      ]
+    },
+    {
+      "name": "10. OPD Visits",
+      "item": [
+        {"name": "Create OPD Visit", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"patientId\": 1,\n  \"doctorId\": 1,\n  \"visitDate\": \"2026-02-20\",\n  \"chiefComplaint\": \"Fever and headache\",\n  \"diagnosis\": \"Viral infection\",\n  \"treatmentPlan\": \"Rest and fluids, prescribed paracetamol\",\n  \"visitType\": \"CONSULTATION\"\n}"}, "url": "{{base_url}}/api/opd/visits"}},
+        {"name": "Get Visit by ID", "request": {"method": "GET", "url": "{{base_url}}/api/opd/visits/{{opd_visit_id}}"}},
+        {"name": "Get Visits by Patient", "request": {"method": "GET", "url": "{{base_url}}/api/opd/visits/patient/{{patient_id}}"}},
+        {"name": "Get Visits by Doctor", "request": {"method": "GET", "url": "{{base_url}}/api/opd/visits/doctor/{{doctor_id}}?date=2026-02-20"}},
+        {"name": "Update Visit", "request": {"method": "PUT", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"patientId\": 1,\n  \"doctorId\": 1,\n  \"visitDate\": \"2026-02-20\",\n  \"chiefComplaint\": \"Fever - improving\",\n  \"diagnosis\": \"Viral infection - resolving\",\n  \"treatmentPlan\": \"Continue rest and medication\",\n  \"visitType\": \"CONSULTATION\"\n}"}, "url": "{{base_url}}/api/opd/visits/{{opd_visit_id}}"}},
+        {"name": "Complete Visit", "request": {"method": "PATCH", "url": "{{base_url}}/api/opd/visits/{{opd_visit_id}}/complete"}}
+      ]
+    },
+    {
+      "name": "11. Prescriptions",
+      "item": [
+        {"name": "Create Prescription", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"patientId\": 1,\n  \"doctorId\": 1,\n  \"prescriptionDate\": \"2026-02-20\",\n  \"items\": [\n    {\"medicineId\": 1, \"dosage\": \"500mg\", \"frequency\": \"TDS\", \"duration\": \"5 days\", \"quantity\": 15}\n  ],\n  \"specialInstructions\": \"Take after food\",\n  \"validityDays\": 30\n}"}, "url": "{{base_url}}/api/prescriptions"}},
+        {"name": "Get Prescription by ID", "request": {"method": "GET", "url": "{{base_url}}/api/prescriptions/{{prescription_id}}"}},
+        {"name": "Get Prescription by Number", "request": {"method": "GET", "url": "{{base_url}}/api/prescriptions/number/PRES-000001"}},
+        {"name": "Get Prescriptions by Patient", "request": {"method": "GET", "url": "{{base_url}}/api/prescriptions/patient/{{patient_id}}"}}
+      ]
+    },
+    {
+      "name": "12. Pharmacy - Dashboard",
+      "item": [
+        {"name": "Get Pharmacy Dashboard (Today)", "request": {"method": "GET", "url": "{{base_url}}/api/pharmacy/dashboard?date=2026-02-20"}},
+        {"name": "Get Pharmacy Dashboard (Custom Date)", "request": {"method": "GET", "url": "{{base_url}}/api/pharmacy/dashboard?date=2026-02-01"}}
+      ]
+    },
+    {
+      "name": "13. Pharmacy - Vendors",
+      "item": [
+        {"name": "Create Vendor", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"name\": \"MediSupply Co.\",\n  \"contactPerson\": \"Rajesh Kumar\",\n  \"email\": \"rajesh@medisupply.com\",\n  \"phone\": \"9988776655\",\n  \"address\": \"789 Industrial Area\",\n  \"city\": \"Mumbai\",\n  \"state\": \"Maharashtra\",\n  \"pincode\": \"400093\",\n  \"gstNumber\": \"27ABCDE1234F1Z5\",\n  \"licenseNumber\": \"LIC-PH-2024-001\",\n  \"status\": \"ACTIVE\"\n}"}, "url": "{{base_url}}/api/pharmacy/vendors"}},
+        {"name": "Get All Vendors", "request": {"method": "GET", "url": "{{base_url}}/api/pharmacy/vendors"}},
+        {"name": "Get Vendor by ID", "request": {"method": "GET", "url": "{{base_url}}/api/pharmacy/vendors/{{vendor_id}}"}},
+        {"name": "Get Active Vendors", "request": {"method": "GET", "url": "{{base_url}}/api/pharmacy/vendors/active"}},
+        {"name": "Update Vendor", "request": {"method": "PUT", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"name\": \"MediSupply Co. Updated\",\n  \"contactPerson\": \"Rajesh Kumar\",\n  \"email\": \"rajesh.updated@medisupply.com\",\n  \"phone\": \"9988776655\",\n  \"address\": \"789 Industrial Area\",\n  \"city\": \"Mumbai\",\n  \"state\": \"Maharashtra\",\n  \"pincode\": \"400093\",\n  \"gstNumber\": \"27ABCDE1234F1Z5\",\n  \"licenseNumber\": \"LIC-PH-2024-001\",\n  \"status\": \"ACTIVE\"\n}"}, "url": "{{base_url}}/api/pharmacy/vendors/{{vendor_id}}"}},
+        {"name": "Delete Vendor", "request": {"method": "DELETE", "url": "{{base_url}}/api/pharmacy/vendors/{{vendor_id}}"}}
+      ]
+    },
+    {
+      "name": "14. Pharmacy - Stock",
+      "item": [
+        {"name": "Record Purchase", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"medicineId\": 1,\n  \"vendorId\": 1,\n  \"quantity\": 500,\n  \"unitCost\": 5.50,\n  \"totalCost\": 2750.00,\n  \"batchNumber\": \"BATCH-2026-001\",\n  \"expiryDate\": \"2027-12-31\",\n  \"purchaseDate\": \"2026-02-20\",\n  \"invoiceNumber\": \"INV-2026-001\",\n  \"notes\": \"Regular monthly stock\"\n}"}, "url": "{{base_url}}/api/pharmacy/stock/purchase"}},
+        {"name": "Get Stock by Medicine", "request": {"method": "GET", "url": "{{base_url}}/api/pharmacy/stock/medicine/{{medicine_id}}"}},
+        {"name": "Get Batches by Medicine", "request": {"method": "GET", "url": "{{base_url}}/api/pharmacy/stock/batches/medicine/{{medicine_id}}"}},
+        {"name": "Get Stock Transactions", "request": {"method": "GET", "url": "{{base_url}}/api/pharmacy/stock/transactions?medicineId={{medicine_id}}&startDate=2026-01-01&endDate=2026-02-28"}},
+        {"name": "Adjust Stock (Increase)", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"medicineId\": 1,\n  \"adjustmentType\": \"INCREASE\",\n  \"quantity\": 50,\n  \"reason\": \"Stock count correction after physical audit\",\n  \"batchNumber\": \"BATCH-2026-001\"\n}"}, "url": "{{base_url}}/api/pharmacy/stock/adjust"}},
+        {"name": "Adjust Stock (Decrease)", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"medicineId\": 1,\n  \"adjustmentType\": \"DECREASE\",\n  \"quantity\": 10,\n  \"reason\": \"Expired stock removed\",\n  \"batchNumber\": \"BATCH-2026-001\"\n}"}, "url": "{{base_url}}/api/pharmacy/stock/adjust"}}
+      ]
+    },
+    {
+      "name": "15. Pharmacy - Dispensing",
+      "item": [
+        {"name": "Dispense Medicine", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"prescriptionId\": 1,\n  \"patientId\": 1,\n  \"dispensedBy\": 1,\n  \"items\": [\n    {\"medicineId\": 1, \"quantity\": 15, \"batchNumber\": \"BATCH-2026-001\"}\n  ],\n  \"notes\": \"Dispensed as per prescription\"\n}"}, "url": "{{base_url}}/api/pharmacy/dispensing"}},
+        {"name": "Get Dispensing by ID", "request": {"method": "GET", "url": "{{base_url}}/api/pharmacy/dispensing/1"}},
+        {"name": "Get Dispensing by Prescription", "request": {"method": "GET", "url": "{{base_url}}/api/pharmacy/dispensing/prescription/{{prescription_id}}"}},
+        {"name": "Get Dispensing by Patient", "request": {"method": "GET", "url": "{{base_url}}/api/pharmacy/dispensing/patient/{{patient_id}}"}},
+        {"name": "Get Dispensing by Date Range", "request": {"method": "GET", "url": "{{base_url}}/api/pharmacy/dispensing/date-range?startDate=2026-02-01&endDate=2026-02-28"}}
+      ]
+    },
+    {
+      "name": "16. Lab - Test Templates",
+      "item": [
+        {"name": "Create Lab Test (CBC)", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"name\": \"Complete Blood Count\",\n  \"code\": \"CBC\",\n  \"category\": \"HEMATOLOGY\",\n  \"description\": \"Complete blood count with differential\",\n  \"price\": 350.00,\n  \"turnaroundHours\": 4,\n  \"sampleType\": \"BLOOD\",\n  \"referenceRange\": \"WBC: 4.5-11.0, RBC: 4.5-5.5, Hgb: 13.5-17.5\",\n  \"isActive\": true\n}"}, "url": "{{base_url}}/api/lab/tests"}},
+        {"name": "Create Lab Test (Lipid Profile)", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"name\": \"Lipid Profile\",\n  \"code\": \"LIPID\",\n  \"category\": \"BIOCHEMISTRY\",\n  \"description\": \"Total cholesterol, LDL, HDL, Triglycerides\",\n  \"price\": 600.00,\n  \"turnaroundHours\": 6,\n  \"sampleType\": \"BLOOD\",\n  \"referenceRange\": \"Total Cholesterol: <200, LDL: <100, HDL: >60\",\n  \"isActive\": true\n}"}, "url": "{{base_url}}/api/lab/tests"}},
+        {"name": "Create Lab Test (Urine)", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"name\": \"Urine Routine\",\n  \"code\": \"URINE-R\",\n  \"category\": \"UROLOGY\",\n  \"description\": \"Complete urine examination\",\n  \"price\": 150.00,\n  \"turnaroundHours\": 2,\n  \"sampleType\": \"URINE\",\n  \"referenceRange\": \"Color: Yellow, pH: 4.5-8.0, Protein: Negative\",\n  \"isActive\": true\n}"}, "url": "{{base_url}}/api/lab/tests"}},
+        {"name": "Get All Lab Tests", "request": {"method": "GET", "url": "{{base_url}}/api/lab/tests"}},
+        {"name": "Get Lab Test by ID", "request": {"method": "GET", "url": "{{base_url}}/api/lab/tests/{{lab_test_id}}"}},
+        {"name": "Get Tests by Category (HEMATOLOGY)", "request": {"method": "GET", "url": "{{base_url}}/api/lab/tests/category/HEMATOLOGY"}},
+        {"name": "Get Tests by Category (BIOCHEMISTRY)", "request": {"method": "GET", "url": "{{base_url}}/api/lab/tests/category/BIOCHEMISTRY"}},
+        {"name": "Search Lab Tests", "request": {"method": "GET", "url": "{{base_url}}/api/lab/tests/search?query=blood"}},
+        {"name": "Update Lab Test", "request": {"method": "PUT", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"name\": \"Complete Blood Count - Updated\",\n  \"code\": \"CBC\",\n  \"category\": \"HEMATOLOGY\",\n  \"description\": \"Complete blood count with differential and platelets\",\n  \"price\": 400.00,\n  \"turnaroundHours\": 3,\n  \"sampleType\": \"BLOOD\",\n  \"referenceRange\": \"WBC: 4.5-11.0, RBC: 4.5-5.5, Hgb: 13.5-17.5\",\n  \"isActive\": true\n}"}, "url": "{{base_url}}/api/lab/tests/{{lab_test_id}}"}}
+      ]
+    },
+    {
+      "name": "17. Lab - Orders",
+      "item": [
+        {"name": "Create Lab Order", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"patientId\": 1,\n  \"doctorId\": 1,\n  \"testIds\": [1, 2],\n  \"priority\": \"ROUTINE\",\n  \"clinicalNotes\": \"Routine checkup - annual blood work\",\n  \"sampleCollectionDate\": \"2026-02-20\"\n}"}, "url": "{{base_url}}/api/lab/orders?userId={{user_id}}"}},
+        {"name": "Create Urgent Lab Order", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"patientId\": 1,\n  \"doctorId\": 1,\n  \"testIds\": [1],\n  \"priority\": \"URGENT\",\n  \"clinicalNotes\": \"Emergency - suspected infection\",\n  \"sampleCollectionDate\": \"2026-02-20\"\n}"}, "url": "{{base_url}}/api/lab/orders?userId={{user_id}}"}},
+        {"name": "Get Lab Order by ID", "request": {"method": "GET", "url": "{{base_url}}/api/lab/orders/{{lab_order_id}}?userId={{user_id}}"}},
+        {"name": "Get Lab Order by Number", "request": {"method": "GET", "url": "{{base_url}}/api/lab/orders/number/LAB-000001?userId={{user_id}}"}},
+        {"name": "Get Lab Orders by Patient", "request": {"method": "GET", "url": "{{base_url}}/api/lab/orders/patient/{{patient_id}}?userId={{user_id}}"}},
+        {"name": "Get Orders by Status (PENDING)", "request": {"method": "GET", "url": "{{base_url}}/api/lab/orders/status/PENDING?userId={{user_id}}"}},
+        {"name": "Get Orders by Status (SAMPLE_COLLECTED)", "request": {"method": "GET", "url": "{{base_url}}/api/lab/orders/status/SAMPLE_COLLECTED?userId={{user_id}}"}},
+        {"name": "Get Orders by Status (PROCESSING)", "request": {"method": "GET", "url": "{{base_url}}/api/lab/orders/status/PROCESSING?userId={{user_id}}"}},
+        {"name": "Get Orders by Status (COMPLETED)", "request": {"method": "GET", "url": "{{base_url}}/api/lab/orders/status/COMPLETED?userId={{user_id}}"}},
+        {"name": "Get Orders by Date Range", "request": {"method": "GET", "url": "{{base_url}}/api/lab/orders/date-range?startDate=2026-02-01&endDate=2026-02-28&userId={{user_id}}"}},
+        {"name": "Collect Sample", "request": {"method": "PATCH", "url": "{{base_url}}/api/lab/orders/{{lab_order_id}}/collect-sample?userId={{user_id}}"}},
+        {"name": "Update Order Status (PROCESSING)", "request": {"method": "PATCH", "url": "{{base_url}}/api/lab/orders/{{lab_order_id}}/status?status=PROCESSING&userId={{user_id}}"}},
+        {"name": "Update Order Status (COMPLETED)", "request": {"method": "PATCH", "url": "{{base_url}}/api/lab/orders/{{lab_order_id}}/status?status=COMPLETED&userId={{user_id}}"}},
+        {"name": "Get Lab Daily Summary", "request": {"method": "GET", "url": "{{base_url}}/api/lab/orders/summary/daily?date=2026-02-20&userId={{user_id}}"}}
+      ]
+    },
+    {
+      "name": "18. Lab - Results",
+      "item": [
+        {"name": "Create Lab Result", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"labOrderId\": 1,\n  \"testId\": 1,\n  \"results\": [\n    {\"parameter\": \"WBC\", \"value\": \"7.5\", \"unit\": \"10^3/uL\", \"referenceRange\": \"4.5-11.0\", \"status\": \"NORMAL\"},\n    {\"parameter\": \"RBC\", \"value\": \"5.0\", \"unit\": \"10^6/uL\", \"referenceRange\": \"4.5-5.5\", \"status\": \"NORMAL\"},\n    {\"parameter\": \"Hemoglobin\", \"value\": \"14.5\", \"unit\": \"g/dL\", \"referenceRange\": \"13.5-17.5\", \"status\": \"NORMAL\"}\n  ],\n  \"technologistNotes\": \"All values within normal range\"\n}"}, "url": "{{base_url}}/api/lab/results?userId={{user_id}}"}},
+        {"name": "Create Abnormal Lab Result", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"labOrderId\": 1,\n  \"testId\": 1,\n  \"results\": [\n    {\"parameter\": \"WBC\", \"value\": \"15.2\", \"unit\": \"10^3/uL\", \"referenceRange\": \"4.5-11.0\", \"status\": \"HIGH\"},\n    {\"parameter\": \"RBC\", \"value\": \"3.8\", \"unit\": \"10^6/uL\", \"referenceRange\": \"4.5-5.5\", \"status\": \"LOW\"}\n  ],\n  \"technologistNotes\": \"Elevated WBC - possible infection. Low RBC - possible anemia.\"\n}"}, "url": "{{base_url}}/api/lab/results?userId={{user_id}}"}},
+        {"name": "Get Lab Result by ID", "request": {"method": "GET", "url": "{{base_url}}/api/lab/results/{{lab_result_id}}?userId={{user_id}}"}},
+        {"name": "Get Lab Results by Patient", "request": {"method": "GET", "url": "{{base_url}}/api/lab/results/patient/{{patient_id}}?userId={{user_id}}"}},
+        {"name": "Verify Lab Result", "request": {"method": "PATCH", "url": "{{base_url}}/api/lab/results/{{lab_result_id}}/verify?userId={{user_id}}"}},
+        {"name": "Publish Lab Result", "request": {"method": "PATCH", "url": "{{base_url}}/api/lab/results/{{lab_result_id}}/publish?userId={{user_id}}"}}
+      ]
+    },
+    {
+      "name": "19. Bills",
+      "item": [
+        {"name": "Create Bill (Consultation)", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"patientId\": 1,\n  \"items\": [\n    {\n      \"description\": \"Consultation Fee - Dr. Smith\",\n      \"quantity\": 1,\n      \"unitPrice\": 500.00,\n      \"amount\": 500.00\n    }\n  ],\n  \"discount\": 0,\n  \"notes\": \"Regular consultation fee\"\n}"}, "url": "{{base_url}}/api/bills?userId={{user_id}}"}},
+        {"name": "Create Bill (Lab Tests)", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"patientId\": 1,\n  \"items\": [\n    {\n      \"description\": \"Complete Blood Count (CBC)\",\n      \"quantity\": 1,\n      \"unitPrice\": 350.00,\n      \"amount\": 350.00\n    },\n    {\n      \"description\": \"Lipid Profile\",\n      \"quantity\": 1,\n      \"unitPrice\": 600.00,\n      \"amount\": 600.00\n    }\n  ],\n  \"discount\": 50.00,\n  \"notes\": \"Lab tests - senior citizen discount applied\"\n}"}, "url": "{{base_url}}/api/bills?userId={{user_id}}"}},
+        {"name": "Create Bill (Pharmacy)", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"patientId\": 1,\n  \"items\": [\n    {\n      \"description\": \"Paracetamol 500mg x 15 tabs\",\n      \"quantity\": 15,\n      \"unitPrice\": 2.50,\n      \"amount\": 37.50\n    },\n    {\n      \"description\": \"Vitamin C 500mg x 10 tabs\",\n      \"quantity\": 10,\n      \"unitPrice\": 5.00,\n      \"amount\": 50.00\n    }\n  ],\n  \"discount\": 0,\n  \"notes\": \"Medicine dispensed as per prescription PRES-000001\"\n}"}, "url": "{{base_url}}/api/bills?userId={{user_id}}"}},
+        {"name": "Get Bill by ID", "request": {"method": "GET", "url": "{{base_url}}/api/bills/{{bill_id}}?userId={{user_id}}"}},
+        {"name": "Get Bill by Number", "request": {"method": "GET", "url": "{{base_url}}/api/bills/number/BILL-000001?userId={{user_id}}"}},
+        {"name": "Get Bills by Patient", "request": {"method": "GET", "url": "{{base_url}}/api/bills/patient/{{patient_id}}?userId={{user_id}}"}},
+        {"name": "Get Bills by Date", "request": {"method": "GET", "url": "{{base_url}}/api/bills/date/2026-02-20?userId={{user_id}}"}},
+        {"name": "Get Bills by Status (PENDING)", "request": {"method": "GET", "url": "{{base_url}}/api/bills/status/PENDING?userId={{user_id}}"}},
+        {"name": "Get Bills by Status (PAID)", "request": {"method": "GET", "url": "{{base_url}}/api/bills/status/PAID?userId={{user_id}}"}},
+        {"name": "Get Bills by Status (PARTIALLY_PAID)", "request": {"method": "GET", "url": "{{base_url}}/api/bills/status/PARTIALLY_PAID?userId={{user_id}}"}},
+        {"name": "Get Daily Revenue", "request": {"method": "GET", "url": "{{base_url}}/api/bills/revenue/daily?date=2026-02-20&userId={{user_id}}"}}
+      ]
+    },
+    {
+      "name": "20. Payments",
+      "item": [
+        {"name": "Record Payment (Cash - Full)", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"billId\": 1,\n  \"amount\": 500.00,\n  \"paymentMethod\": \"CASH\",\n  \"notes\": \"Full payment received in cash\"\n}"}, "url": "{{base_url}}/api/payments?userId={{user_id}}"}},
+        {"name": "Record Payment (UPI)", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"billId\": 1,\n  \"amount\": 900.00,\n  \"paymentMethod\": \"UPI\",\n  \"transactionReference\": \"UPI-TXN-2026-001\",\n  \"notes\": \"Payment via GPay\"\n}"}, "url": "{{base_url}}/api/payments?userId={{user_id}}"}},
+        {"name": "Record Payment (Card)", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"billId\": 1,\n  \"amount\": 500.00,\n  \"paymentMethod\": \"CARD\",\n  \"transactionReference\": \"CARD-TXN-2026-001\",\n  \"notes\": \"Debit card payment\"\n}"}, "url": "{{base_url}}/api/payments?userId={{user_id}}"}},
+        {"name": "Record Payment (NEFT/Bank Transfer)", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"billId\": 1,\n  \"amount\": 1200.00,\n  \"paymentMethod\": \"BANK_TRANSFER\",\n  \"transactionReference\": \"NEFT-TXN-2026-001\",\n  \"notes\": \"NEFT bank transfer\"\n}"}, "url": "{{base_url}}/api/payments?userId={{user_id}}"}},
+        {"name": "Get All Payments", "request": {"method": "GET", "url": "{{base_url}}/api/payments?userId={{user_id}}"}},
+        {"name": "Get Payment by ID", "request": {"method": "GET", "url": "{{base_url}}/api/payments/{{payment_id}}?userId={{user_id}}"}},
+        {"name": "Get Payment by Number", "request": {"method": "GET", "url": "{{base_url}}/api/payments/number/PAY-000001?userId={{user_id}}"}},
+        {"name": "Get Payments by Bill", "request": {"method": "GET", "url": "{{base_url}}/api/payments/bill/{{bill_id}}?userId={{user_id}}"}},
+        {"name": "Get Payments by Method (CASH)", "request": {"method": "GET", "url": "{{base_url}}/api/payments/method/CASH?userId={{user_id}}"}},
+        {"name": "Get Payments by Method (UPI)", "request": {"method": "GET", "url": "{{base_url}}/api/payments/method/UPI?userId={{user_id}}"}},
+        {"name": "Get Payments by Date Range", "request": {"method": "GET", "url": "{{base_url}}/api/payments/date-range?startDate=2026-02-01&endDate=2026-02-28&userId={{user_id}}"}},
+        {"name": "Get Daily Collection", "request": {"method": "GET", "url": "{{base_url}}/api/payments/collection/daily?date=2026-02-20&userId={{user_id}}"}}
+      ]
+    },
+    {
+      "name": "21. Admin",
+      "item": [
+        {"name": "Create Super Admin", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"username\": \"superadmin2\",\n  \"email\": \"superadmin2@hospital.com\",\n  \"password\": \"superadmin123\",\n  \"firstName\": \"Super\",\n  \"lastName\": \"Admin Two\",\n  \"mobile\": \"9876543100\"\n}"}, "url": "{{base_url}}/api/admin/super-admin?adminId={{super_admin_id}}&hospitalId={{hospital_id}}"}},
+        {"name": "Get All Super Admins", "request": {"method": "GET", "url": "{{base_url}}/api/admin/superadmins?hospitalId={{hospital_id}}"}},
+        {"name": "Get All Permissions", "request": {"method": "GET", "url": "{{base_url}}/api/admin/permissions"}}
+      ]
+    },
+    {
+      "name": "22. Data Fix",
+      "item": [
+        {
+          "name": "Test Doctors",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/api/data-fix/test-doctors",
+            "description": "Retrieves all doctors with hospital information for testing"
+          }
+        },
+        {
+          "name": "Verify Data",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/api/data-fix/verify-data",
+            "description": "Performs comprehensive data verification and returns system statistics"
+          }
+        },
+        {
+          "name": "Fix Hospital Associations",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/api/data-fix/fix-hospital-associations",
+            "description": "Fixes users without hospital associations by assigning them to hospital ID 1"
+          }
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {"key": "base_url", "value": "http://localhost:8080"},
+    {"key": "hospital_id", "value": "1"},
+    {"key": "patient_id", "value": "1"},
+    {"key": "doctor_id", "value": "1"},
+    {"key": "user_id", "value": "2"},
+    {"key": "appointment_id", "value": "1"},
+    {"key": "super_admin_id", "value": "1"},
+    {"key": "auth_token", "value": ""},
+    {"key": "medicine_id", "value": "1"},
+    {"key": "vendor_id", "value": "1"},
+    {"key": "lab_test_id", "value": "1"},
+    {"key": "lab_order_id", "value": "1"},
+    {"key": "lab_result_id", "value": "1"},
+    {"key": "bill_id", "value": "1"},
+    {"key": "payment_id", "value": "1"},
+    {"key": "prescription_id", "value": "1"},
+    {"key": "opd_visit_id", "value": "1"},
+    {"key": "deletion_request_id", "value": "1"},
+    {"key": "role_id", "value": "1"}
+  ]
+}

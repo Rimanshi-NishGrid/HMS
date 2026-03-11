@@ -1,0 +1,28 @@
+YOUR FRONTEND DEV SERVER MUST BE RESTARTED!
+
+The file has been updated but your dev server is still serving the old compiled version.
+
+DO THIS NOW:
+
+1. Find the terminal running your frontend (shows "VITE" or "npm run dev")
+
+2. Press Ctrl+C to stop it
+
+3. Run these commands:
+   cd frontend-admin
+   npm run dev
+
+4. Wait for "ready" message
+
+5. Go to your browser and press Ctrl+Shift+R (hard refresh)
+
+6. Navigate to: http://localhost:5173/pharmacy/medicines
+   (or whatever port your frontend is running on)
+
+7. Click "Add New Medicine"
+
+YOU WILL SEE THE NEW FORM!
+
+The file IS updated. Your dev server just needs to recompile it.
+
+IF YOU DON'T RESTART THE DEV SERVER, YOU WILL KEEP SEEING THE OLD VERSION!

@@ -1,0 +1,10 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/hms_db?currentSchema=hms
+    username: hmsadmin
+    password: hms123
+
+logging:
+  level:
+    root: INFO  # ← Changed from DEBUG
+    com.hospital.hms: INFO  # ← Changed from DEBUG

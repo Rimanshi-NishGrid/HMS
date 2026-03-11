@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Frontend API</title>
+</head>
+<body>
+    <h1>Frontend API Test</h1>
+    <p>Check browser console for results</p>
+    
+    <script type="module">
+        // Test if the API methods are available
+        import pharmacyApi from './frontend-admin/src/services/pharmacyApi.js';
+        
+        console.log('Testing pharmacyApi methods:');
+        console.log('createSalesReturn:', typeof pharmacyApi.createSalesReturn);
+        console.log('getAllSalesReturns:', typeof pharmacyApi.getAllSalesReturns);
+        console.log('createPurchaseReturn:', typeof pharmacyApi.createPurchaseReturn);
+        console.log('getAllPurchaseReturns:', typeof pharmacyApi.getAllPurchaseReturns);
+        
+        if (typeof pharmacyApi.createSalesReturn === 'function') {
+            console.log('✅ Sales Return APIs are properly exported');
+        } else {
+            console.log('❌ Sales Return APIs are missing');
+        }
+        
+        if (typeof pharmacyApi.createPurchaseReturn === 'function') {
+            console.log('✅ Purchase Return APIs are properly exported');
+        } else {
+            console.log('❌ Purchase Return APIs are missing');
+        }
+    </script>
+</body>
+</html>

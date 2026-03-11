@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sidebar Permission Diagnostic Tool</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #1F6F78;
+            margin-bottom: 10px;
+        }
+        .section {
+            margin: 20px 0;
+            padding: 15px;
+            background: #f9f9f9;
+            border-left: 4px solid #1F6F78;
+        }
+        .section h2 {
+            margin-top: 0;
+            color: #333;
+        }
+        pre {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 4px;
+            overflow-x: auto;
+        }
+        .status {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-weight: bold;
+            margin: 5px 0;
+        }
+        .status.success {
+            background: #d4edda;
+            color: #155724;
+        }
+        .status.error {
+            background: #f8d7da;
+            color: #721c24;
+        }
+        .status.warning {
+            background: #fff3cd;
+            color: #856404;
+        }
+        button {
+            background: #1F6F78;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 10px 5px;
+        }
+        button:hover {
+            background: #2C8C99;
+        }
+        .result {
+            margin-top: 10px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background: #1F6F78;
+            color: white;
+        }
+        .copy-btn {
+            background: #4CAF50;
+            padding: 6px 12px;
+            font-size: 14px;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 Sidebar Permission Diagnostic Tool</h1>
+        <p>This tool helps diagnose why the sidebar is showing all menu items instead of filtering by permissions.</p>
+
+        <div class="section">
+            <h2>Step 1: Check User Data</h2>
+            <p>Click the button below to check the current logged-in user's data from localStorage.</p>
+            <button onclick="checkUserData()">Check User Data</button>
+            <button class="copy-btn" onclick="copyToClipboard('userResult')">Copy Result</button>
+            <div id="userResult" class="result"></div>
+        </div>
+
+        <div class="section">
+            <h2>Step 2: Check Permissions API</h2>
+            <p>Click the button below to fetch permissions from the backend API.</p>
+            <button onclick="checkPermissionsAPI()">Check Permissions API</button>
+            <button class="copy-btn" onclick="copyToClipboard('permissionsResult')">Copy Result</button>
+            <div id="permissionsResult" class="result"></div>
+        </div>
+
+        <div class="section">
+            <h2>Step 3: Simulate Sidebar Filtering</h2>
+            <p>Click the button below to simulate the sidebar filtering logic.</p>
+            <button onclick="simulateSidebarFiltering()">Simulate Filtering</button>
+            <button class="copy-btn" onclick="copyToClipboard('filteringResult')">Copy Result</button>
+            <div id="filteringResult" class="result"></div>
+        </div>
+
+        <div class="section">
+            <h2>Step 4: Diagnosis & Solution</h2>
+            <div id="diagnosis" class="result"></div>
+        </div>
+    </div>
+
+    <script>
+        let userData = null;
+        let permissionsData = null;
+
+        function checkUserData() {
+            const resultDiv = document.getElementById('userResult');
+            try {
+                const userStr = localStorage.getItem('user');
+                if (!userStr) {
+                    resultDiv.innerHTML = '<span class="status error">❌ No user data found in localStorage</span><p>You need to be logged in first!</p>';
+                    return;
+                }
+
+                userData = JSON.parse(userStr);
+                
+                let html = '<span class="status success">✅ User data found</span>';
+                html += '<table>';
+                html += '<tr><th>Property</th><th>Value</th><th>Status</th></tr>';
+                html += `<tr><td>Username</td><td>${userData.username || 'N/A'}</td><td>-</td></tr>`;
+                html += `<tr><td>User ID</td><td>${userData.id || 'N/A'}</td><td>-</td></tr>`;
+                html += `<tr><td>Name</td><td>${userData.firstName || ''} ${userData.lastName || ''}</td><td>-</td></tr>`;
+                
+                const roles = userData.roles || [];
+                const isAdmin = roles.includes('ADMIN');
+                const isSuperAdmin = roles.includes('SUPER_ADMIN');
+                const roleStatus = isSuperAdmin ? '<span class="status success">✅ Correct</span>' : '<span class="status error">❌ Wrong Role</span>';
+                
+                html += `<tr><td>Roles</td><td>${JSON.stringify(roles)}</td><td>${roleStatus}</td></tr>`;
+                html += `<tr><td>Is ADMIN?</td><td>${isAdmin}</td><td>${isAdmin ? '<span class="status warning">⚠️ ADMIN sees all</span>' : ''}</td></tr>`;
+                html += `<tr><td>Is SUPER_ADMIN?</td><td>${isSuperAdmin}</td><td>${isSuperAdmin ? '<span class="status success">✅ Needs permissions</span>' : ''}</td></tr>`;
+                html += '</table>';
+
+                if (isAdmin) {
+                    html += '<div style="margin-top: 15px; padding: 10px; background: #fff3cd; border-left: 4px solid #ffc107;">';
+                    html += '<strong>⚠️ ISSUE FOUND:</strong> User has ADMIN role. ADMIN users see ALL menu items regardless of permissions.';
+                    html += '<br><br><strong>Solution:</strong> User should be created with SUPER_ADMIN role via "Super Admin" menu, not "User Management".';
+                    html += '</div>';
+                } else if (!isSuperAdmin) {
+                    html += '<div style="margin-top: 15px; padding: 10px; background: #f8d7da; border-left: 4px solid #dc3545;">';
+                    html += '<strong>❌ ISSUE FOUND:</strong> User does not have SUPER_ADMIN role.';
+                    html += '<br><br><strong>Solution:</strong> Create user via "Super Admin" menu with SUPER_ADMIN role.';
+                    html += '</div>';
+                }
+
+                resultDiv.innerHTML = html;
+                updateDiagnosis();
+            } catch (error) {
+                resultDiv.innerHTML = `<span class="status error">❌ Error: ${error.message}</span>`;
+            }
+        }
+
+        async function checkPermissionsAPI() {
+            const resultDiv = document.getElementById('permissionsResult');
+            
+            if (!userData) {
+                resultDiv.innerHTML = '<span class="status warning">⚠️ Please check user data first (Step 1)</span>';
+                return;
+            }
+
+            try {
+                const token = localStorage.getItem('token');
+                if (!token) {
+                    resultDiv.innerHTML = '<span class="status error">❌ No token found in localStorage</span>';
+                    return;
+                }
+
+                resultDiv.innerHTML = '<span class="status">⏳ Fetching permissions from API...</span>';
+
+                const response = await fetch(`http://localhost:8080/api/admin/superadmin/${userData.id}/permissions`, {
+                    headers: {
+                        'Authorization': `Bearer ${token}`
+                    }
+                });
+
+                const data = await response.json();
+                permissionsData = data;
+
+                let html = '';
+                if (response.ok && data.success) {
+                    html += '<span class="status success">✅ API call successful</span>';
+                    html += '<table>';
+                    html += '<tr><th>Module</th><th>Action</th><th>Active</th></tr>';
+                    
+                    if (data.data && data.data.length > 0) {
+                        data.data.forEach(perm => {
+                            html += `<tr><td>${perm.module}</td><td>${perm.action}</td><td>${perm.isActive ? '✅' : '❌'}</td></tr>`;
+                        });
+                        html += '</table>';
+                        html += `<p><strong>Total Permissions:</strong> ${data.data.length}</p>`;
+                        html += `<p><strong>Modules:</strong> ${[...new Set(data.data.map(p => p.module))].join(', ')}</p>`;
+                    } else {
+                        html += '</table>';
+                        html += '<div style="margin-top: 15px; padding: 10px; background: #f8d7da; border-left: 4px solid #dc3545;">';
+                        html += '<strong>❌ ISSUE FOUND:</strong> No permissions assigned to this user!';
+                        html += '<br><br><strong>Solution:</strong> Edit the user in "Super Admin" menu and assign permissions.';
+                        html += '</div>';
+                    }
+                } else {
+                    html += `<span class="status error">❌ API call failed</span>`;
+                    html += `<pre>${JSON.stringify(data, null, 2)}</pre>`;
+                }
+
+                resultDiv.innerHTML = html;
+                updateDiagnosis();
+            } catch (error) {
+                resultDiv.innerHTML = `<span class="status error">❌ Error: ${error.message}</span>`;
+            }
+        }
+
+        function simulateSidebarFiltering() {
+            const resultDiv = document.getElementById('filteringResult');
+            
+            if (!userData) {
+                resultDiv.innerHTML = '<span class="status warning">⚠️ Please check user data first (Step 1)</span>';
+                return;
+            }
+
+            const menuItems = [
+                { name: 'Dashboard', roles: ['DOCTOR'], module: null },
+                { name: 'Super Admin', roles: ['ADMIN'], module: 'ADMIN' },
+                { name: 'Patients', roles: ['ADMIN', 'DOCTOR', 'NURSE', 'RECEPTION', 'SUPER_ADMIN'], module: 'PATIENT' },
+                { name: 'User Management', roles: ['ADMIN', 'SUPER_ADMIN'], module: 'USER' },
+                { name: 'Doctors', roles: ['ADMIN', 'SUPER_ADMIN'], module: 'DOCTOR' },
+                { name: 'Appointments', roles: ['ADMIN', 'DOCTOR', 'RECEPTION', 'SUPER_ADMIN'], module: 'APPOINTMENT' },
+                { name: 'Deletion Requests', roles: ['ADMIN'], module: null },
+                { name: 'OPD Console', roles: ['DOCTOR'], module: null },
+                { name: 'OPD Visits', roles: ['ADMIN', 'DOCTOR', 'NURSE', 'SUPER_ADMIN'], module: 'OPD' },
+                { name: 'Patient History', roles: ['ADMIN', 'DOCTOR', 'SUPER_ADMIN'], module: 'PATIENT' },
+                { name: 'Prescriptions', roles: ['ADMIN', 'DOCTOR', 'SUPER_ADMIN'], module: 'PRESCRIPTION' },
+                { name: 'Deletion Requests (SA)', roles: ['SUPER_ADMIN'], module: null }
+            ];
+
+            const userRoles = userData.roles || [];
+            const isAdmin = userRoles.includes('ADMIN');
+            const isSuperAdmin = userRoles.includes('SUPER_ADMIN');
+            
+            const permissions = permissionsData?.data || [];
+            const hasAnyPermission = (module) => {
+                if (isAdmin) return true;
+                return permissions.some(p => (p.module === module || p.module === '*') && p.isActive !== false);
+            };
+
+            let html = '<table>';
+            html += '<tr><th>Menu Item</th><th>Required Roles</th><th>Module</th><th>Has Role?</th><th>Has Permission?</th><th>Visible?</th></tr>';
+
+            const visibleItems = [];
+
+            menuItems.forEach(item => {
+                const hasRole = userRoles.some(role => item.roles.includes(role));
+                let hasPermission = '-';
+                let visible = false;
+
+                if (!hasRole) {
+                    visible = false;
+                } else if (isAdmin) {
+                    visible = true;
+                    hasPermission = 'N/A (ADMIN)';
+                } else if (isSuperAdmin) {
+                    if (!item.module) {
+                        visible = true;
+                        hasPermission = 'N/A (no module)';
+                    } else {
+                        hasPermission = hasAnyPermission(item.module) ? '✅ Yes' : '❌ No';
+                        visible = hasAnyPermission(item.module);
+                    }
+                } else {
+                    visible = true;
+                    hasPermission = 'N/A (other role)';
+                }
+
+                if (visible) visibleItems.push(item.name);
+
+                const visibleStatus = visible ? '<span class="status success">✅ YES</span>' : '<span class="status error">❌ NO</span>';
+                const roleStatus = hasRole ? '✅' : '❌';
+
+                html += `<tr>`;
+                html += `<td><strong>${item.name}</strong></td>`;
+                html += `<td>${item.roles.join(', ')}</td>`;
+                html += `<td>${item.module || '-'}</td>`;
+                html += `<td>${roleStatus}</td>`;
+                html += `<td>${hasPermission}</td>`;
+                html += `<td>${visibleStatus}</td>`;
+                html += `</tr>`;
+            });
+
+            html += '</table>';
+            html += `<div style="margin-top: 15px; padding: 10px; background: #e7f3ff; border-left: 4px solid #2196F3;">`;
+            html += `<strong>📊 Summary:</strong><br>`;
+            html += `<strong>Total Menu Items:</strong> ${menuItems.length}<br>`;
+            html += `<strong>Visible Items:</strong> ${visibleItems.length}<br>`;
+            html += `<strong>Items:</strong> ${visibleItems.join(', ') || 'None'}`;
+            html += `</div>`;
+
+            resultDiv.innerHTML = html;
+            updateDiagnosis();
+        }
+
+        function updateDiagnosis() {
+            const diagnosisDiv = document.getElementById('diagnosis');
+            
+            if (!userData) {
+                diagnosisDiv.innerHTML = '<p>Complete Step 1 first.</p>';
+                return;
+            }
+
+            const roles = userData.roles || [];
+            const isAdmin = roles.includes('ADMIN');
+            const isSuperAdmin = roles.includes('SUPER_ADMIN');
+            const permissions = permissionsData?.data || [];
+
+            let html = '<h3>🔍 Diagnosis</h3>';
+
+            if (isAdmin) {
+                html += '<div style="padding: 15px; background: #fff3cd; border-left: 4px solid #ffc107; margin-bottom: 15px;">';
+                html += '<h4>⚠️ ROOT CAUSE IDENTIFIED</h4>';
+                html += '<p><strong>Problem:</strong> User has ADMIN role. The sidebar code shows ALL menu items to ADMIN users, regardless of permissions.</p>';
+                html += '<p><strong>Why:</strong> In the sidebar code, there\'s this logic:</p>';
+                html += '<pre>if (user.roles?.includes(\'ADMIN\')) {\n  return true; // Show all items\n}</pre>';
+                html += '<p><strong>Solution:</strong></p>';
+                html += '<ol>';
+                html += '<li>Logout from current account</li>';
+                html += '<li>Login as admin</li>';
+                html += '<li>Go to <strong>"Super Admin"</strong> menu (NOT "User Management")</li>';
+                html += '<li>Create a NEW user with SUPER_ADMIN role</li>';
+                html += '<li>Assign ONLY OPD permissions (READ + UPDATE)</li>';
+                html += '<li>Logout and login with the new user</li>';
+                html += '</ol>';
+                html += '</div>';
+            } else if (!isSuperAdmin) {
+                html += '<div style="padding: 15px; background: #f8d7da; border-left: 4px solid #dc3545; margin-bottom: 15px;">';
+                html += '<h4>❌ ROOT CAUSE IDENTIFIED</h4>';
+                html += '<p><strong>Problem:</strong> User does not have SUPER_ADMIN role.</p>';
+                html += '<p><strong>Current Role:</strong> ' + JSON.stringify(roles) + '</p>';
+                html += '<p><strong>Solution:</strong> Create user via "Super Admin" menu to get SUPER_ADMIN role with custom permissions.</p>';
+                html += '</div>';
+            } else if (permissions.length === 0) {
+                html += '<div style="padding: 15px; background: #f8d7da; border-left: 4px solid #dc3545; margin-bottom: 15px;">';
+                html += '<h4>❌ ROOT CAUSE IDENTIFIED</h4>';
+                html += '<p><strong>Problem:</strong> User has SUPER_ADMIN role but NO permissions assigned.</p>';
+                html += '<p><strong>Solution:</strong></p>';
+                html += '<ol>';
+                html += '<li>Login as admin</li>';
+                html += '<li>Go to "Super Admin" menu</li>';
+                html += '<li>Find and edit this user</li>';
+                html += '<li>Assign OPD permissions (READ + UPDATE)</li>';
+                html += '<li>Save and re-login</li>';
+                html += '</ol>';
+                html += '</div>';
+            } else {
+                html += '<div style="padding: 15px; background: #d4edda; border-left: 4px solid #28a745; margin-bottom: 15px;">';
+                html += '<h4>✅ CONFIGURATION LOOKS CORRECT</h4>';
+                html += '<p><strong>User Role:</strong> SUPER_ADMIN ✅</p>';
+                html += '<p><strong>Permissions:</strong> ' + permissions.length + ' assigned ✅</p>';
+                html += '<p><strong>Modules:</strong> ' + [...new Set(permissions.map(p => p.module))].join(', ') + '</p>';
+                html += '<p>If sidebar is still showing all items, try:</p>';
+                html += '<ol>';
+                html += '<li>Clear browser cache (Ctrl+Shift+R)</li>';
+                html += '<li>Logout and login again</li>';
+                html += '<li>Check browser console for errors</li>';
+                html += '</ol>';
+                html += '</div>';
+            }
+
+            diagnosisDiv.innerHTML = html;
+        }
+
+        function copyToClipboard(elementId) {
+            const element = document.getElementById(elementId);
+            const text = element.innerText;
+            navigator.clipboard.writeText(text).then(() => {
+                alert('Copied to clipboard!');
+            });
+        }
+    </script>
+</body>
+</html>

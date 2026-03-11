@@ -1,0 +1,351 @@
+2026-03-05 06:16:39.768 [http-nio-8080-exec-2] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-03-05 06:16:39.797 [http-nio-8080-exec-2] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-03-05 06:16:39.835 [http-nio-8080-exec-2] INFO  c.h.h.m.a.controller.AuthController - Login request received for username: admin
+2026-03-05 06:16:39.836 [http-nio-8080-exec-2] INFO  c.h.h.m.auth.service.AuthService - Login attempt for username: admin
+2026-03-05 06:16:40.028 [http-nio-8080-exec-2] WARN  c.h.h.m.auth.service.AuthService - Invalid password attempt for username: admin
+2026-03-05 06:16:40.029 [http-nio-8080-exec-2] ERROR c.h.h.m.a.controller.AuthController - Login failed: Invalid username or password
+2026-03-05 06:19:16.102 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-05 06:19:16.172 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-03-05 06:19:34.373 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Starting HospitalManagementSystemApplication using Java 21.0.10 with PID 75816 (/home/sharedproject/hms/backend/target/classes started by rimanshi in /home/sharedproject/hms)
+2026-03-05 06:19:34.379 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-05 06:19:47.934 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-05 06:19:47.935 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-03-05 06:19:48.143 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-05 06:19:53.936 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-05 06:19:55.620 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@70bda892
+2026-03-05 06:19:55.622 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-05 06:19:55.828 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-05 06:20:25.507 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Started HospitalManagementSystemApplication in 54.174 seconds (process running for 63.45)
+2026-03-05 06:20:25.526 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-03-05 06:20:25.526 [restartedMain] INFO  c.h.h.common.service.DataInitService - Starting Data Initialization...
+2026-03-05 06:20:25.526 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-03-05 06:20:25.526 [restartedMain] INFO  c.h.h.common.service.DataInitService - 📋 Initializing Roles...
+2026-03-05 06:20:25.818 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All roles already exist
+2026-03-05 06:20:25.819 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🏢 Initializing Departments...
+2026-03-05 06:20:25.975 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All departments already exist
+2026-03-05 06:20:25.981 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🔐 Initializing Permissions...
+2026-03-05 06:20:26.415 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All permissions already exist
+2026-03-05 06:20:26.416 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🏥 Initializing Hospital...
+2026-03-05 06:20:26.429 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Hospital already exists: YASHOKALA NARAYAN HEALTH CENTRE'
+2026-03-05 06:20:26.431 [restartedMain] INFO  c.h.h.common.service.DataInitService - 👤 Initializing Primary Admin User...
+2026-03-05 06:20:26.737 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Primary Admin already exists: admin
+2026-03-05 06:20:26.738 [restartedMain] INFO  c.h.h.common.service.DataInitService -    📝 Login credentials - Username: admin, Password: admin1234
+2026-03-05 06:20:26.738 [restartedMain] INFO  c.h.h.common.service.DataInitService - 👤 Initializing SuperAdmin (OPD)...
+2026-03-05 06:20:26.804 [restartedMain] INFO  c.h.h.common.service.DataInitService -    SuperAdmin (OPD) already exists: superadmin
+2026-03-05 06:20:26.805 [restartedMain] INFO  c.h.h.common.service.DataInitService -    📝 Login credentials - Username: superadmin, Password: admin1234
+2026-03-05 06:20:26.805 [restartedMain] INFO  c.h.h.common.service.DataInitService - 💊 Initializing Sample Medicines...
+2026-03-05 06:20:26.819 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Sample medicines already exist
+2026-03-05 06:20:26.820 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🧪 Initializing Lab Test Templates...
+2026-03-05 06:20:26.973 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All lab test templates already exist
+2026-03-05 06:20:26.974 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-03-05 06:20:26.974 [restartedMain] INFO  c.h.h.common.service.DataInitService - ✅ Data Initialization Completed Successfully!
+2026-03-05 06:20:26.974 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-03-05 06:21:54.851 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-05 06:22:54.948 [http-nio-8080-exec-5] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-03-05 06:22:54.950 [http-nio-8080-exec-5] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-03-05 06:22:55.054 [http-nio-8080-exec-5] INFO  c.h.h.m.a.controller.AuthController - Login request received for username: admin
+2026-03-05 06:22:55.054 [http-nio-8080-exec-5] INFO  c.h.h.m.auth.service.AuthService - Login attempt for username: admin
+2026-03-05 06:22:55.371 [http-nio-8080-exec-5] INFO  c.h.h.m.auth.service.AuthService - Login successful for username: admin
+2026-03-05 06:26:06.514 [http-nio-8080-exec-2] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-03-05 06:26:06.544 [http-nio-8080-exec-2] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-03-05 06:26:06.565 [http-nio-8080-exec-2] INFO  c.h.h.m.a.controller.AuthController - Login request received for username: admin
+2026-03-05 06:26:06.567 [http-nio-8080-exec-2] INFO  c.h.h.m.auth.service.AuthService - Login attempt for username: admin
+2026-03-05 06:26:06.796 [http-nio-8080-exec-2] INFO  c.h.h.m.auth.service.AuthService - Login successful for username: admin
+2026-03-05 06:26:56.216 [http-nio-8080-exec-8] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-03-05 06:26:56.218 [http-nio-8080-exec-8] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-03-05 06:26:56.219 [http-nio-8080-exec-8] INFO  c.h.h.m.a.controller.AuthController - Login request received for username: admin
+2026-03-05 06:26:56.220 [http-nio-8080-exec-8] INFO  c.h.h.m.auth.service.AuthService - Login attempt for username: admin
+2026-03-05 06:26:56.336 [http-nio-8080-exec-8] INFO  c.h.h.m.auth.service.AuthService - Login successful for username: admin
+2026-03-05 06:48:50.712 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Starting HospitalManagementSystemApplication using Java 21.0.10 with PID 2517 (/home/sharedproject/hms/backend/target/classes started by rimanshi in /home/sharedproject/hms)
+2026-03-05 06:48:50.718 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-05 06:49:03.823 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-05 06:49:03.824 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-03-05 06:49:04.431 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-05 06:49:10.335 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-05 06:49:13.433 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@697c0d3b
+2026-03-05 06:49:13.435 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-05 06:49:13.614 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-05 06:49:32.539 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Started HospitalManagementSystemApplication in 44.816 seconds (process running for 48.206)
+2026-03-05 06:49:32.600 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-03-05 06:49:32.600 [restartedMain] INFO  c.h.h.common.service.DataInitService - Starting Data Initialization...
+2026-03-05 06:49:32.600 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-03-05 06:49:32.600 [restartedMain] INFO  c.h.h.common.service.DataInitService - 📋 Initializing Roles...
+2026-03-05 06:49:32.833 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All roles already exist
+2026-03-05 06:49:32.842 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🏢 Initializing Departments...
+2026-03-05 06:49:32.969 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All departments already exist
+2026-03-05 06:49:32.969 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🔐 Initializing Permissions...
+2026-03-05 06:49:33.340 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All permissions already exist
+2026-03-05 06:49:33.341 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🏥 Initializing Hospital...
+2026-03-05 06:49:33.346 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Hospital already exists: YASHOKALA NARAYAN HEALTH CENTRE'
+2026-03-05 06:49:33.347 [restartedMain] INFO  c.h.h.common.service.DataInitService - 👤 Initializing Primary Admin User...
+2026-03-05 06:49:33.436 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Primary Admin already exists: admin
+2026-03-05 06:49:33.442 [restartedMain] INFO  c.h.h.common.service.DataInitService -    📝 Login credentials - Username: admin, Password: admin1234
+2026-03-05 06:49:33.449 [restartedMain] INFO  c.h.h.common.service.DataInitService - 👤 Initializing SuperAdmin (OPD)...
+2026-03-05 06:49:33.497 [restartedMain] INFO  c.h.h.common.service.DataInitService -    SuperAdmin (OPD) already exists: superadmin
+2026-03-05 06:49:33.497 [restartedMain] INFO  c.h.h.common.service.DataInitService -    📝 Login credentials - Username: superadmin, Password: admin1234
+2026-03-05 06:49:33.497 [restartedMain] INFO  c.h.h.common.service.DataInitService - 💊 Initializing Sample Medicines...
+2026-03-05 06:49:33.512 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Sample medicines already exist
+2026-03-05 06:49:33.512 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🧪 Initializing Lab Test Templates...
+2026-03-05 06:49:33.848 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All lab test templates already exist
+2026-03-05 06:49:33.851 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-03-05 06:49:33.851 [restartedMain] INFO  c.h.h.common.service.DataInitService - ✅ Data Initialization Completed Successfully!
+2026-03-05 06:49:33.851 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-03-05 06:52:46.638 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-05 06:52:56.624 [http-nio-8080-exec-8] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-03-05 06:52:56.629 [http-nio-8080-exec-8] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-03-05 06:52:56.720 [http-nio-8080-exec-8] INFO  c.h.h.m.a.controller.AuthController - Login request received for username: admin
+2026-03-05 06:52:56.723 [http-nio-8080-exec-8] INFO  c.h.h.m.auth.service.AuthService - Login attempt for username: admin
+2026-03-05 06:52:57.136 [http-nio-8080-exec-8] INFO  c.h.h.m.auth.service.AuthService - Login successful for username: admin
+2026-03-05 07:00:27.018 [http-nio-8080-exec-5] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'id': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Long'; For input string: "next-code"]
+2026-03-05 07:02:15.641 [http-nio-8080-exec-9] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'id': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Long'; For input string: "next-code"]
+2026-03-05 07:09:24.812 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-05 07:09:24.870 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-03-05 07:13:22.056 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Starting HospitalManagementSystemApplication using Java 21.0.10 with PID 5836 (/home/sharedproject/hms/backend/target/classes started by rimanshi in /home/sharedproject/hms)
+2026-03-05 07:13:22.061 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-05 07:13:26.944 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-05 07:13:26.948 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-03-05 07:13:27.020 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-05 07:13:28.057 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-05 07:13:28.773 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7d16a00e
+2026-03-05 07:13:28.775 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-05 07:13:28.966 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-05 07:13:40.881 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Started HospitalManagementSystemApplication in 20.269 seconds (process running for 22.188)
+2026-03-05 07:13:40.898 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-03-05 07:13:40.898 [restartedMain] INFO  c.h.h.common.service.DataInitService - Starting Data Initialization...
+2026-03-05 07:13:40.898 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-03-05 07:13:40.900 [restartedMain] INFO  c.h.h.common.service.DataInitService - 📋 Initializing Roles...
+2026-03-05 07:13:41.066 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All roles already exist
+2026-03-05 07:13:41.067 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🏢 Initializing Departments...
+2026-03-05 07:13:41.244 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All departments already exist
+2026-03-05 07:13:41.245 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🔐 Initializing Permissions...
+2026-03-05 07:13:41.622 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All permissions already exist
+2026-03-05 07:13:41.623 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🏥 Initializing Hospital...
+2026-03-05 07:13:41.629 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Hospital already exists: YASHOKALA NARAYAN HEALTH CENTRE'
+2026-03-05 07:13:41.630 [restartedMain] INFO  c.h.h.common.service.DataInitService - 👤 Initializing Primary Admin User...
+2026-03-05 07:13:41.684 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Primary Admin already exists: admin
+2026-03-05 07:13:41.684 [restartedMain] INFO  c.h.h.common.service.DataInitService -    📝 Login credentials - Username: admin, Password: admin1234
+2026-03-05 07:13:41.684 [restartedMain] INFO  c.h.h.common.service.DataInitService - 👤 Initializing SuperAdmin (OPD)...
+2026-03-05 07:13:41.756 [restartedMain] INFO  c.h.h.common.service.DataInitService -    SuperAdmin (OPD) already exists: superadmin
+2026-03-05 07:13:41.757 [restartedMain] INFO  c.h.h.common.service.DataInitService -    📝 Login credentials - Username: superadmin, Password: admin1234
+2026-03-05 07:13:41.757 [restartedMain] INFO  c.h.h.common.service.DataInitService - 💊 Initializing Sample Medicines...
+2026-03-05 07:13:41.780 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Sample medicines already exist
+2026-03-05 07:13:41.789 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🧪 Initializing Lab Test Templates...
+2026-03-05 07:13:42.010 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All lab test templates already exist
+2026-03-05 07:13:42.010 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-03-05 07:13:42.010 [restartedMain] INFO  c.h.h.common.service.DataInitService - ✅ Data Initialization Completed Successfully!
+2026-03-05 07:13:42.010 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-03-05 07:13:58.380 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-05 07:15:14.558 [http-nio-8080-exec-2] INFO  o.a.coyote.http11.Http11Processor - Error parsing HTTP request header
+ Note: further occurrences of HTTP request parsing errors will be logged at DEBUG level.
+java.lang.IllegalArgumentException: Invalid character found in the request target [/api/medicines?hospitalId=[object%20Object] ]. The valid characters are defined in RFC 7230 and RFC 3986
+	at org.apache.coyote.http11.Http11InputBuffer.parseRequestLine(Http11InputBuffer.java:477)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:272)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-05 07:18:15.129 [http-nio-8080-exec-3] INFO  c.h.h.c.s.CodeGenerationService - Generated vendor code: NIS-VEN-2026-0001
+2026-03-05 07:18:15.271 [http-nio-8080-exec-7] INFO  c.h.h.c.s.CodeGenerationService - Generated vendor code: NIS-VEN-2026-0001
+2026-03-05 07:19:49.923 [http-nio-8080-exec-5] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [2] in public org.springframework.http.ResponseEntity<com.hospital.hms.common.dto.ApiResponse<com.hospital.hms.module.pharmacy.dto.VendorDto>> com.hospital.hms.module.pharmacy.controller.VendorController.createVendor(java.lang.Long,java.lang.Long,com.hospital.hms.module.pharmacy.dto.VendorDto): [Field error in object 'vendorDto' on field 'vendorCode': rejected value [null]; codes [NotBlank.vendorDto.vendorCode,NotBlank.vendorCode,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [vendorDto.vendorCode,vendorCode]; arguments []; default message [vendorCode]]; default message [Vendor code is required]] ]
+2026-03-05 07:24:11.296 [http-nio-8080-exec-9] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [2] in public org.springframework.http.ResponseEntity<com.hospital.hms.common.dto.ApiResponse<com.hospital.hms.module.pharmacy.dto.VendorDto>> com.hospital.hms.module.pharmacy.controller.VendorController.createVendor(java.lang.Long,java.lang.Long,com.hospital.hms.module.pharmacy.dto.VendorDto): [Field error in object 'vendorDto' on field 'vendorCode': rejected value [null]; codes [NotBlank.vendorDto.vendorCode,NotBlank.vendorCode,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [vendorDto.vendorCode,vendorCode]; arguments []; default message [vendorCode]]; default message [Vendor code is required]] ]
+2026-03-05 07:32:13.600 [http-nio-8080-exec-8] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-03-05 07:32:13.601 [http-nio-8080-exec-8] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-03-05 07:32:13.610 [http-nio-8080-exec-8] INFO  c.h.h.m.a.controller.AuthController - Login request received for username: admin
+2026-03-05 07:32:13.611 [http-nio-8080-exec-8] INFO  c.h.h.m.auth.service.AuthService - Login attempt for username: admin
+2026-03-05 07:32:13.889 [http-nio-8080-exec-8] INFO  c.h.h.m.auth.service.AuthService - Login successful for username: admin
+2026-03-05 07:33:12.645 [http-nio-8080-exec-5] INFO  o.a.coyote.http11.Http11Processor - Error parsing HTTP request header
+ Note: further occurrences of HTTP request parsing errors will be logged at DEBUG level.
+java.lang.IllegalArgumentException: Invalid character found in the request target [/api/medicines?hospitalId=[object%20Object] ]. The valid characters are defined in RFC 7230 and RFC 3986
+	at org.apache.coyote.http11.Http11InputBuffer.parseRequestLine(Http11InputBuffer.java:477)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:272)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-05 07:44:22.243 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-05 07:44:22.251 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-03-05 07:44:42.481 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Starting HospitalManagementSystemApplication using Java 21.0.10 with PID 7409 (/home/sharedproject/hms/backend/target/classes started by rimanshi in /home/sharedproject/hms)
+2026-03-05 07:44:42.484 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-05 07:44:52.691 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-05 07:44:52.692 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-03-05 07:44:52.787 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-05 07:44:54.702 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-05 07:44:55.660 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7813369d
+2026-03-05 07:44:55.663 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-05 07:44:55.812 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-05 07:45:19.740 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Started HospitalManagementSystemApplication in 40.23 seconds (process running for 45.04)
+2026-03-05 07:45:20.104 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-03-05 07:45:20.105 [restartedMain] INFO  c.h.h.common.service.DataInitService - Starting Data Initialization...
+2026-03-05 07:45:20.105 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-03-05 07:45:20.105 [restartedMain] INFO  c.h.h.common.service.DataInitService - 📋 Initializing Roles...
+2026-03-05 07:45:20.491 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All roles already exist
+2026-03-05 07:45:20.492 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🏢 Initializing Departments...
+2026-03-05 07:45:20.600 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All departments already exist
+2026-03-05 07:45:20.600 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🔐 Initializing Permissions...
+2026-03-05 07:45:21.268 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All permissions already exist
+2026-03-05 07:45:21.268 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🏥 Initializing Hospital...
+2026-03-05 07:45:21.278 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Hospital already exists: YASHOKALA NARAYAN HEALTH CENTRE'
+2026-03-05 07:45:21.279 [restartedMain] INFO  c.h.h.common.service.DataInitService - 👤 Initializing Primary Admin User...
+2026-03-05 07:45:21.338 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Primary Admin already exists: admin
+2026-03-05 07:45:21.338 [restartedMain] INFO  c.h.h.common.service.DataInitService -    📝 Login credentials - Username: admin, Password: admin1234
+2026-03-05 07:45:21.339 [restartedMain] INFO  c.h.h.common.service.DataInitService - 👤 Initializing SuperAdmin (OPD)...
+2026-03-05 07:45:21.360 [restartedMain] INFO  c.h.h.common.service.DataInitService -    SuperAdmin (OPD) already exists: superadmin
+2026-03-05 07:45:21.361 [restartedMain] INFO  c.h.h.common.service.DataInitService -    📝 Login credentials - Username: superadmin, Password: admin1234
+2026-03-05 07:45:21.361 [restartedMain] INFO  c.h.h.common.service.DataInitService - 💊 Initializing Sample Medicines...
+2026-03-05 07:45:21.391 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Sample medicines already exist
+2026-03-05 07:45:21.391 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🧪 Initializing Lab Test Templates...
+2026-03-05 07:45:21.666 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All lab test templates already exist
+2026-03-05 07:45:21.669 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-03-05 07:45:21.669 [restartedMain] INFO  c.h.h.common.service.DataInitService - ✅ Data Initialization Completed Successfully!
+2026-03-05 07:45:21.669 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-03-05 07:45:27.396 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-05 07:46:08.216 [http-nio-8080-exec-5] INFO  o.a.coyote.http11.Http11Processor - Error parsing HTTP request header
+ Note: further occurrences of HTTP request parsing errors will be logged at DEBUG level.
+java.lang.IllegalArgumentException: Invalid character found in the request target [/api/medicines?hospitalId=[object%20Object] ]. The valid characters are defined in RFC 7230 and RFC 3986
+	at org.apache.coyote.http11.Http11InputBuffer.parseRequestLine(Http11InputBuffer.java:477)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:272)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-05 07:49:39.304 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-05 07:49:39.336 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-03-05 07:50:33.240 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Starting HospitalManagementSystemApplication using Java 21.0.10 with PID 8154 (/home/sharedproject/hms/backend/target/classes started by rimanshi in /home/sharedproject/hms)
+2026-03-05 07:50:33.244 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-05 07:50:37.920 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-05 07:50:37.921 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-03-05 07:50:37.981 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-05 07:50:38.946 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-05 07:50:39.880 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@1239ec71
+2026-03-05 07:50:39.883 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-05 07:50:39.928 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-05 07:50:54.729 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Started HospitalManagementSystemApplication in 23.197 seconds (process running for 25.352)
+2026-03-05 07:50:54.748 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-03-05 07:50:54.754 [restartedMain] INFO  c.h.h.common.service.DataInitService - Starting Data Initialization...
+2026-03-05 07:50:54.754 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-03-05 07:50:54.754 [restartedMain] INFO  c.h.h.common.service.DataInitService - 📋 Initializing Roles...
+2026-03-05 07:50:55.051 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All roles already exist
+2026-03-05 07:50:55.052 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🏢 Initializing Departments...
+2026-03-05 07:50:55.252 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All departments already exist
+2026-03-05 07:50:55.252 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🔐 Initializing Permissions...
+2026-03-05 07:50:55.594 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All permissions already exist
+2026-03-05 07:50:55.594 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🏥 Initializing Hospital...
+2026-03-05 07:50:55.605 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Hospital already exists: YASHOKALA NARAYAN HEALTH CENTRE'
+2026-03-05 07:50:55.606 [restartedMain] INFO  c.h.h.common.service.DataInitService - 👤 Initializing Primary Admin User...
+2026-03-05 07:50:55.708 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Primary Admin already exists: admin
+2026-03-05 07:50:55.708 [restartedMain] INFO  c.h.h.common.service.DataInitService -    📝 Login credentials - Username: admin, Password: admin1234
+2026-03-05 07:50:55.708 [restartedMain] INFO  c.h.h.common.service.DataInitService - 👤 Initializing SuperAdmin (OPD)...
+2026-03-05 07:50:55.732 [restartedMain] INFO  c.h.h.common.service.DataInitService -    SuperAdmin (OPD) already exists: superadmin
+2026-03-05 07:50:55.750 [restartedMain] INFO  c.h.h.common.service.DataInitService -    📝 Login credentials - Username: superadmin, Password: admin1234
+2026-03-05 07:50:55.750 [restartedMain] INFO  c.h.h.common.service.DataInitService - 💊 Initializing Sample Medicines...
+2026-03-05 07:50:55.778 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Sample medicines already exist
+2026-03-05 07:50:55.778 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🧪 Initializing Lab Test Templates...
+2026-03-05 07:50:56.027 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All lab test templates already exist
+2026-03-05 07:50:56.027 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-03-05 07:50:56.028 [restartedMain] INFO  c.h.h.common.service.DataInitService - ✅ Data Initialization Completed Successfully!
+2026-03-05 07:50:56.028 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-03-05 07:58:29.328 [http-nio-8080-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-05 07:58:43.839 [http-nio-8080-exec-1] INFO  c.h.h.c.s.CodeGenerationService - Generated vendor code: NIS-VEN-2026-0001
+2026-03-05 07:58:43.880 [http-nio-8080-exec-8] INFO  c.h.h.c.s.CodeGenerationService - Generated vendor code: NIS-VEN-2026-0001
+2026-03-05 07:59:20.140 [http-nio-8080-exec-3] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [2] in public org.springframework.http.ResponseEntity<com.hospital.hms.common.dto.ApiResponse<com.hospital.hms.module.pharmacy.dto.VendorDto>> com.hospital.hms.module.pharmacy.controller.VendorController.createVendor(java.lang.Long,java.lang.Long,com.hospital.hms.module.pharmacy.dto.VendorDto): [Field error in object 'vendorDto' on field 'vendorCode': rejected value [null]; codes [NotBlank.vendorDto.vendorCode,NotBlank.vendorCode,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [vendorDto.vendorCode,vendorCode]; arguments []; default message [vendorCode]]; default message [Vendor code is required]] ]
+2026-03-05 08:00:34.770 [http-nio-8080-exec-1] INFO  o.a.coyote.http11.Http11Processor - Error parsing HTTP request header
+ Note: further occurrences of HTTP request parsing errors will be logged at DEBUG level.
+java.lang.IllegalArgumentException: Invalid character found in the request target [/api/medicines?hospitalId=[object%20Object] ]. The valid characters are defined in RFC 7230 and RFC 3986
+	at org.apache.coyote.http11.Http11InputBuffer.parseRequestLine(Http11InputBuffer.java:477)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:272)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-05 08:07:40.658 [http-nio-8080-exec-4] INFO  c.h.h.c.s.CodeGenerationService - Generated vendor code: NIS-VEN-2026-0001
+2026-03-05 08:07:40.749 [http-nio-8080-exec-7] INFO  c.h.h.c.s.CodeGenerationService - Generated vendor code: NIS-VEN-2026-0001
+2026-03-05 08:08:00.223 [http-nio-8080-exec-9] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [2] in public org.springframework.http.ResponseEntity<com.hospital.hms.common.dto.ApiResponse<com.hospital.hms.module.pharmacy.dto.VendorDto>> com.hospital.hms.module.pharmacy.controller.VendorController.createVendor(java.lang.Long,java.lang.Long,com.hospital.hms.module.pharmacy.dto.VendorDto): [Field error in object 'vendorDto' on field 'vendorCode': rejected value [null]; codes [NotBlank.vendorDto.vendorCode,NotBlank.vendorCode,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [vendorDto.vendorCode,vendorCode]; arguments []; default message [vendorCode]]; default message [Vendor code is required]] ]
+2026-03-05 08:23:38.490 [http-nio-8080-exec-6] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-03-05 08:23:38.493 [http-nio-8080-exec-6] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-03-05 08:23:38.506 [http-nio-8080-exec-6] INFO  c.h.h.m.a.controller.AuthController - Login request received for username: admin
+2026-03-05 08:23:38.507 [http-nio-8080-exec-6] INFO  c.h.h.m.auth.service.AuthService - Login attempt for username: admin
+2026-03-05 08:23:39.268 [http-nio-8080-exec-6] INFO  c.h.h.m.auth.service.AuthService - Login successful for username: admin
+2026-03-05 08:23:39.385 [http-nio-8080-exec-4] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/auth/test
+2026-03-05 08:23:39.386 [http-nio-8080-exec-4] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/auth/test
+2026-03-05 08:23:41.440 [http-nio-8080-exec-8] INFO  c.h.h.m.auth.service.UserService - Creating new user: test.doctor.1772695421
+2026-03-05 08:23:41.702 [http-nio-8080-exec-8] INFO  c.h.h.m.auth.service.UserService - User created successfully: test.doctor.1772695421
+2026-03-05 08:23:42.047 [http-nio-8080-exec-2] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/patients/count
+2026-03-05 08:23:42.047 [http-nio-8080-exec-2] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/patients/count
+2026-03-05 08:23:42.185 [http-nio-8080-exec-7] INFO  c.h.h.m.p.service.PatientService - Registering new patient: Test Patient
+2026-03-05 08:23:42.451 [http-nio-8080-exec-7] INFO  c.h.h.m.p.service.PatientService - Patient registered successfully with UHID: 0015
+2026-03-05 08:23:43.483 [http-nio-8080-exec-4] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/appointments/doctor/1
+2026-03-05 08:23:43.484 [http-nio-8080-exec-4] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/appointments/doctor/1
+2026-03-05 08:23:43.666 [http-nio-8080-exec-1] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/appointments/doctor/1/patients
+2026-03-05 08:23:43.669 [http-nio-8080-exec-1] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/appointments/doctor/1/patients
+2026-03-05 08:23:43.893 [http-nio-8080-exec-3] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/appointments/stats
+2026-03-05 08:23:43.894 [http-nio-8080-exec-3] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/appointments/stats
+2026-03-05 08:26:57.367 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-05 08:26:57.401 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-03-05 08:26:57.858 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Starting HospitalManagementSystemApplication using Java 21.0.10 with PID 8154 (/home/sharedproject/hms/backend/target/classes started by rimanshi in /home/sharedproject/hms)
+2026-03-05 08:26:57.865 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-05 08:27:00.362 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-05 08:27:00.362 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-03-05 08:27:00.380 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-05 08:27:00.577 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2026-03-05 08:27:00.623 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@7290176c
+2026-03-05 08:27:00.623 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2026-03-05 08:27:00.637 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-05 08:27:01.440 [restartedMain] WARN  o.s.b.a.s.s.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 9de133d6-ab5c-4ef8-976c-7312fe8816e0
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-03-05 08:27:02.100 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Started HospitalManagementSystemApplication in 4.355 seconds (process running for 2192.724)
+2026-03-05 08:27:25.228 [Thread-7] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2026-03-05 08:27:25.264 [Thread-7] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+2026-03-05 08:27:25.565 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Starting HospitalManagementSystemApplication using Java 21.0.10 with PID 8154 (/home/sharedproject/hms/backend/target/classes started by rimanshi in /home/sharedproject/hms)
+2026-03-05 08:27:25.569 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-05 08:27:26.839 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-05 08:27:26.839 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-03-05 08:27:26.860 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-05 08:27:26.984 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Starting...
+2026-03-05 08:27:27.071 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-3 - Added connection org.postgresql.jdbc.PgConnection@611ffb51
+2026-03-05 08:27:27.072 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Start completed.
+2026-03-05 08:27:27.080 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-05 08:27:34.896 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Started HospitalManagementSystemApplication in 9.383 seconds (process running for 2225.52)
+2026-03-05 08:27:34.903 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-03-05 08:27:34.903 [restartedMain] INFO  c.h.h.common.service.DataInitService - Starting Data Initialization...
+2026-03-05 08:27:34.903 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-03-05 08:27:34.903 [restartedMain] INFO  c.h.h.common.service.DataInitService - 📋 Initializing Roles...
+2026-03-05 08:27:34.960 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All roles already exist
+2026-03-05 08:27:34.961 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🏢 Initializing Departments...
+2026-03-05 08:27:35.048 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All departments already exist
+2026-03-05 08:27:35.048 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🔐 Initializing Permissions...
+2026-03-05 08:27:35.213 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All permissions already exist
+2026-03-05 08:27:35.214 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🏥 Initializing Hospital...
+2026-03-05 08:27:35.220 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Hospital already exists: YASHOKALA NARAYAN HEALTH CENTRE'
+2026-03-05 08:27:35.221 [restartedMain] INFO  c.h.h.common.service.DataInitService - 👤 Initializing Primary Admin User...
+2026-03-05 08:27:35.248 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Primary Admin already exists: admin
+2026-03-05 08:27:35.248 [restartedMain] INFO  c.h.h.common.service.DataInitService -    📝 Login credentials - Username: admin, Password: admin1234
+2026-03-05 08:27:35.249 [restartedMain] INFO  c.h.h.common.service.DataInitService - 👤 Initializing SuperAdmin (OPD)...
+2026-03-05 08:27:35.264 [restartedMain] INFO  c.h.h.common.service.DataInitService -    SuperAdmin (OPD) already exists: superadmin
+2026-03-05 08:27:35.265 [restartedMain] INFO  c.h.h.common.service.DataInitService -    📝 Login credentials - Username: superadmin, Password: admin1234
+2026-03-05 08:27:35.265 [restartedMain] INFO  c.h.h.common.service.DataInitService - 💊 Initializing Sample Medicines...
+2026-03-05 08:27:35.272 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Sample medicines already exist
+2026-03-05 08:27:35.272 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🧪 Initializing Lab Test Templates...
+2026-03-05 08:27:35.460 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All lab test templates already exist
+2026-03-05 08:27:35.460 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-03-05 08:27:35.460 [restartedMain] INFO  c.h.h.common.service.DataInitService - ✅ Data Initialization Completed Successfully!
+2026-03-05 08:27:35.461 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================

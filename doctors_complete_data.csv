@@ -1,0 +1,4 @@
+doctor_id,user_id,username,email,first_name,last_name,mobile,status,specialization,qualification,experience_years,consultation_fee,registration_number,is_available,max_appointments_per_day,hospital_id,doctor_created,user_created
+1,9,doc1,tanya@gmail.com,Tanya,Singh,,ACTIVE,Surgeon,"MBBS, MD",6,1000.00,10,t,11,1,2026-02-21 06:03:51.276724,2026-02-21 06:03:51.000279
+2,11,doc2,stuti@gmail.com,Stuti,S,2222200000,ACTIVE,General Physician,MBBS,0,800.00,102,t,20,1,2026-02-21 07:18:17.980965,2026-02-21 07:18:17.925978
+3,12,doc3,amit@gmail.com,Amit,Sharma,8080808080,ACTIVE,Oncologist,MBBS,10,1000.00,HOSP001-103,t,5,1,2026-02-21 10:11:48.769311,2026-02-21 10:11:48.41495

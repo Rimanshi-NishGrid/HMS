@@ -1,0 +1,68 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: hospital-management-system
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/hms_db?currentSchema=hms
+    username: hmsadmin
+    password: hms123
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 5
+      connection-timeout: 30000
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false  # Disabled - SQL logging handled by logback
+    properties:
+      hibernate:
+        format_sql: true
+        default_schema: hms
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        highlight_sql: true
+        use_sql_comments: false  # Disable comments for cleaner logs
+    open-in-view: false
+
+  web:
+    resources:
+      static-locations: classpath:/static/
+
+  # File upload configuration
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+      enabled: true
+
+jwt:
+  secret: hms-secret-key-change-in-production-minimum-256-bits-recommended-for-security-purposes
+  expiration: 86400000
+
+# File upload directory
+app:
+  upload:
+    dir: uploads
+
+# Clean logging configuration
+logging:
+  pattern:
+    console: "%clr(%d{HH:mm:ss.SSS}){faint} %clr(${LOG_LEVEL_PATTERN:-%5p}) %clr(|){faint} %clr([%15.15t]){faint} %clr(%-40.40logger{39}){cyan} %clr(:){faint} %m%n"
+  level:
+    root: INFO
+    com.hospital.hms: DEBUG
+    com.hospital.hms.module.daycare: TRACE
+    org.springframework: WARN
+    org.springframework.context: DEBUG
+    org.springframework.beans.factory.support: DEBUG
+    org.springframework.web: DEBUG
+    org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping: TRACE
+    org.springframework.security: WARN
+    org.hibernate: WARN
+    org.hibernate.SQL: DEBUG
+    org.hibernate.type.descriptor.sql.BasicBinder: TRACE
+    org.hibernate.engine.jdbc.spi.SqlExceptionHelper: ERROR

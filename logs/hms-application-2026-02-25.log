@@ -1,0 +1,1149 @@
+2026-02-25 04:42:06.584 [Thread-51] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-13 - Shutdown initiated...
+2026-02-25 04:42:06.638 [Thread-51] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-13 - Shutdown completed.
+2026-02-25 04:42:06.877 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Starting HospitalManagementSystemApplication using Java 21.0.10 with PID 320402 (/home/sharedproject/hms/backend/target/classes started by rimanshi in /home/sharedproject/hms)
+2026-02-25 04:42:06.878 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-25 04:42:08.429 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-25 04:42:08.430 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-02-25 04:42:08.452 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-25 04:42:08.577 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-14 - Starting...
+2026-02-25 04:42:08.620 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-14 - Added connection org.postgresql.jdbc.PgConnection@5f4e36cc
+2026-02-25 04:42:08.621 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-14 - Start completed.
+2026-02-25 04:42:08.670 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-02-25 04:42:11.927 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Started HospitalManagementSystemApplication in 5.175 seconds (process running for 70381.02)
+2026-02-25 04:42:11.932 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-02-25 04:42:11.932 [restartedMain] INFO  c.h.h.common.service.DataInitService - Starting Data Initialization...
+2026-02-25 04:42:11.932 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-02-25 04:42:11.933 [restartedMain] INFO  c.h.h.common.service.DataInitService - 📋 Initializing Roles...
+2026-02-25 04:42:11.962 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All roles already exist
+2026-02-25 04:42:11.963 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🏢 Initializing Departments...
+2026-02-25 04:42:12.013 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All departments already exist
+2026-02-25 04:42:12.014 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🔐 Initializing Permissions...
+2026-02-25 04:42:12.225 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All permissions already exist
+2026-02-25 04:42:12.226 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🏥 Initializing Hospital...
+2026-02-25 04:42:12.235 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Hospital already exists: YASHOKALA NARAYAN HEALTH CENTRE'
+2026-02-25 04:42:12.237 [restartedMain] INFO  c.h.h.common.service.DataInitService - 👤 Initializing Primary Admin User...
+2026-02-25 04:42:12.261 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Primary Admin already exists: admin
+2026-02-25 04:42:12.261 [restartedMain] INFO  c.h.h.common.service.DataInitService -    📝 Login credentials - Username: admin, Password: admin1234
+2026-02-25 04:42:12.262 [restartedMain] INFO  c.h.h.common.service.DataInitService - 👤 Initializing SuperAdmin (OPD)...
+2026-02-25 04:42:12.277 [restartedMain] INFO  c.h.h.common.service.DataInitService -    SuperAdmin (OPD) already exists: superadmin
+2026-02-25 04:42:12.278 [restartedMain] INFO  c.h.h.common.service.DataInitService -    📝 Login credentials - Username: superadmin, Password: admin1234
+2026-02-25 04:42:12.278 [restartedMain] INFO  c.h.h.common.service.DataInitService - 💊 Initializing Sample Medicines...
+2026-02-25 04:42:12.285 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Sample medicines already exist
+2026-02-25 04:42:12.286 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🧪 Initializing Lab Test Templates...
+2026-02-25 04:42:12.375 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All lab test templates already exist
+2026-02-25 04:42:12.376 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-02-25 04:42:12.376 [restartedMain] INFO  c.h.h.common.service.DataInitService - ✅ Data Initialization Completed Successfully!
+2026-02-25 04:42:12.376 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-02-25 04:42:13.351 [Thread-55] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-14 - Shutdown initiated...
+2026-02-25 04:42:13.370 [Thread-55] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-14 - Shutdown completed.
+2026-02-25 04:42:13.539 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Starting HospitalManagementSystemApplication using Java 21.0.10 with PID 320402 (/home/sharedproject/hms/backend/target/classes started by rimanshi in /home/sharedproject/hms)
+2026-02-25 04:42:13.539 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-25 04:42:14.219 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-25 04:42:14.220 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-02-25 04:42:14.231 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-25 04:42:14.306 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-15 - Starting...
+2026-02-25 04:42:14.349 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-15 - Added connection org.postgresql.jdbc.PgConnection@2483a48
+2026-02-25 04:42:14.349 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-15 - Start completed.
+2026-02-25 04:42:14.354 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-02-25 04:42:16.827 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Started HospitalManagementSystemApplication in 3.348 seconds (process running for 70385.92)
+2026-02-25 04:42:16.831 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-02-25 04:42:16.832 [restartedMain] INFO  c.h.h.common.service.DataInitService - Starting Data Initialization...
+2026-02-25 04:42:16.832 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-02-25 04:42:16.832 [restartedMain] INFO  c.h.h.common.service.DataInitService - 📋 Initializing Roles...
+2026-02-25 04:42:16.859 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All roles already exist
+2026-02-25 04:42:16.859 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🏢 Initializing Departments...
+2026-02-25 04:42:16.895 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All departments already exist
+2026-02-25 04:42:16.895 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🔐 Initializing Permissions...
+2026-02-25 04:42:17.026 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All permissions already exist
+2026-02-25 04:42:17.026 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🏥 Initializing Hospital...
+2026-02-25 04:42:17.034 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Hospital already exists: YASHOKALA NARAYAN HEALTH CENTRE'
+2026-02-25 04:42:17.035 [restartedMain] INFO  c.h.h.common.service.DataInitService - 👤 Initializing Primary Admin User...
+2026-02-25 04:42:17.056 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Primary Admin already exists: admin
+2026-02-25 04:42:17.057 [restartedMain] INFO  c.h.h.common.service.DataInitService -    📝 Login credentials - Username: admin, Password: admin1234
+2026-02-25 04:42:17.057 [restartedMain] INFO  c.h.h.common.service.DataInitService - 👤 Initializing SuperAdmin (OPD)...
+2026-02-25 04:42:17.074 [restartedMain] INFO  c.h.h.common.service.DataInitService -    SuperAdmin (OPD) already exists: superadmin
+2026-02-25 04:42:17.077 [restartedMain] INFO  c.h.h.common.service.DataInitService -    📝 Login credentials - Username: superadmin, Password: admin1234
+2026-02-25 04:42:17.078 [restartedMain] INFO  c.h.h.common.service.DataInitService - 💊 Initializing Sample Medicines...
+2026-02-25 04:42:17.083 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Sample medicines already exist
+2026-02-25 04:42:17.083 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🧪 Initializing Lab Test Templates...
+2026-02-25 04:42:17.232 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All lab test templates already exist
+2026-02-25 04:42:17.232 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-02-25 04:42:17.232 [restartedMain] INFO  c.h.h.common.service.DataInitService - ✅ Data Initialization Completed Successfully!
+2026-02-25 04:42:17.232 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-02-25 07:17:42.393 [http-nio-8080-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-25 07:17:42.525 [http-nio-8080-exec-6] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 07:17:42.525 [http-nio-8080-exec-6] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 07:17:42.682 [http-nio-8080-exec-5] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 07:17:42.683 [http-nio-8080-exec-5] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 08:50:19.331 [Thread-59] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-15 - Shutdown initiated...
+2026-02-25 08:50:19.392 [Thread-59] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-15 - Shutdown completed.
+2026-02-25 08:50:20.131 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Starting HospitalManagementSystemApplication using Java 21.0.10 with PID 320402 (/home/sharedproject/hms/backend/target/classes started by rimanshi in /home/sharedproject/hms)
+2026-02-25 08:50:20.132 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-25 08:50:25.876 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-25 08:50:25.877 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-02-25 08:50:25.952 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-25 08:50:26.264 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-16 - Starting...
+2026-02-25 08:50:26.417 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-16 - Added connection org.postgresql.jdbc.PgConnection@2e385ff6
+2026-02-25 08:50:26.420 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-16 - Start completed.
+2026-02-25 08:50:26.532 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-02-25 08:50:26.805 [restartedMain] ERROR o.s.b.w.e.tomcat.TomcatStarter - Error starting Tomcat context. Exception: org.springframework.beans.factory.UnsatisfiedDependencyException. Message: Error creating bean with name 'jwtAuthenticationFilter' defined in file [/home/sharedproject/hms/backend/target/classes/com/hospital/hms/common/security/JwtAuthenticationFilter.class]: Unsatisfied dependency expressed through constructor parameter 1: Error creating bean with name 'customUserDetailsService' defined in file [/home/sharedproject/hms/backend/target/classes/com/hospital/hms/common/security/CustomUserDetailsService.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'userRepository' defined in com.hospital.hms.module.auth.repository.UserRepository defined in @EnableJpaRepositories declared on HospitalManagementSystemApplication: Cannot resolve reference to bean 'jpaSharedEM_entityManagerFactory' while setting bean property 'entityManager'
+2026-02-25 08:50:26.824 [restartedMain] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-02-25 08:50:26.828 [restartedMain] WARN  o.a.c.loader.WebappClassLoaderBase - The web application [ROOT] appears to have started a thread named [HikariPool-16:housekeeper] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/jdk.internal.misc.Unsafe.park(Native Method)
+ java.base/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
+ java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1797)
+ java.base/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1182)
+ java.base/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:899)
+ java.base/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1070)
+ java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1130)
+ java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+ java.base/java.lang.Thread.run(Thread.java:1583)
+2026-02-25 08:50:26.831 [restartedMain] WARN  o.a.c.loader.WebappClassLoaderBase - The web application [ROOT] appears to have started a thread named [HikariPool-16:connection-adder] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/sun.security.ssl.SSLSessionImpl.<init>(SSLSessionImpl.java:115)
+ java.base/sun.security.ssl.TransportContext.<init>(TransportContext.java:152)
+ java.base/sun.security.ssl.TransportContext.<init>(TransportContext.java:121)
+ java.base/sun.security.ssl.SSLSocketImpl.<init>(SSLSocketImpl.java:283)
+ java.base/sun.security.ssl.SSLSocketFactoryImpl.createSocket(SSLSocketFactoryImpl.java:108)
+ org.postgresql.ssl.WrappedFactory.createSocket(WrappedFactory.java:50)
+ org.postgresql.ssl.MakeSSL.convert(MakeSSL.java:40)
+ org.postgresql.core.v3.ConnectionFactoryImpl.enableSSL(ConnectionFactoryImpl.java:658)
+ org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:207)
+ org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+ org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+ org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:290)
+ org.postgresql.Driver.makeConnection(Driver.java:448)
+ org.postgresql.Driver.connect(Driver.java:298)
+ com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+ com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+ com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+ com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+ com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+ com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+ java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+ java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+ java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+ java.base/java.lang.Thread.run(Thread.java:1583)
+2026-02-25 08:50:26.868 [restartedMain] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server
+2026-02-25 08:50:26.871 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-16 - Shutdown initiated...
+2026-02-25 08:50:26.917 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-16 - Shutdown completed.
+2026-02-25 08:50:27.148 [restartedMain] ERROR o.s.boot.SpringApplication - Application run failed
+org.springframework.context.ApplicationContextException: Unable to start web server
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.onRefresh(ServletWebServerApplicationContext.java:170)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:621)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350)
+	at com.hospital.hms.HospitalManagementSystemApplication.main(HospitalManagementSystemApplication.java:14)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+Caused by: org.springframework.boot.web.server.WebServerException: Unable to start embedded Tomcat
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:147)
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.<init>(TomcatWebServer.java:107)
+	at org.springframework.boot.web.embedded.tomcat.TomcatServletWebServerFactory.getTomcatWebServer(TomcatServletWebServerFactory.java:517)
+	at org.springframework.boot.web.embedded.tomcat.TomcatServletWebServerFactory.getWebServer(TomcatServletWebServerFactory.java:219)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.createWebServer(ServletWebServerApplicationContext.java:193)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.onRefresh(ServletWebServerApplicationContext.java:167)
+	... 11 common frames omitted
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'jwtAuthenticationFilter' defined in file [/home/sharedproject/hms/backend/target/classes/com/hospital/hms/common/security/JwtAuthenticationFilter.class]: Unsatisfied dependency expressed through constructor parameter 1: Error creating bean with name 'customUserDetailsService' defined in file [/home/sharedproject/hms/backend/target/classes/com/hospital/hms/common/security/CustomUserDetailsService.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'userRepository' defined in com.hospital.hms.module.auth.repository.UserRepository defined in @EnableJpaRepositories declared on HospitalManagementSystemApplication: Cannot resolve reference to bean 'jpaSharedEM_entityManagerFactory' while setting bean property 'entityManager'
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:804)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:240)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1395)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1232)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207)
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.getOrderedBeansOfType(ServletContextInitializerBeans.java:230)
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.addAsRegistrationBean(ServletContextInitializerBeans.java:184)
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.addAsRegistrationBean(ServletContextInitializerBeans.java:179)
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.addAdaptableBeans(ServletContextInitializerBeans.java:164)
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.<init>(ServletContextInitializerBeans.java:96)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.getServletContextInitializerBeans(ServletWebServerApplicationContext.java:271)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.selfInitialize(ServletWebServerApplicationContext.java:245)
+	at org.springframework.boot.web.embedded.tomcat.TomcatStarter.onStartup(TomcatStarter.java:52)
+	at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4452)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1201)
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1191)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:81)
+	at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+	at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:747)
+	at org.apache.catalina.core.StandardHost.startInternal(StandardHost.java:783)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1201)
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1191)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:81)
+	at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+	at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:747)
+	at org.apache.catalina.core.StandardEngine.startInternal(StandardEngine.java:201)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.core.StandardService.startInternal(StandardService.java:410)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.core.StandardServer.startInternal(StandardServer.java:868)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.startup.Tomcat.start(Tomcat.java:436)
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:128)
+	... 16 common frames omitted
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'customUserDetailsService' defined in file [/home/sharedproject/hms/backend/target/classes/com/hospital/hms/common/security/CustomUserDetailsService.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'userRepository' defined in com.hospital.hms.module.auth.repository.UserRepository defined in @EnableJpaRepositories declared on HospitalManagementSystemApplication: Cannot resolve reference to bean 'jpaSharedEM_entityManagerFactory' while setting bean property 'entityManager'
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:804)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:240)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1395)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1232)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1770)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1653)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791)
+	... 57 common frames omitted
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'userRepository' defined in com.hospital.hms.module.auth.repository.UserRepository defined in @EnableJpaRepositories declared on HospitalManagementSystemApplication: Cannot resolve reference to bean 'jpaSharedEM_entityManagerFactory' while setting bean property 'entityManager'
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveReference(BeanDefinitionValueResolver.java:377)
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveValueIfNecessary(BeanDefinitionValueResolver.java:135)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.applyPropertyValues(AbstractAutowireCapableBeanFactory.java:1725)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1474)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:606)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1708)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1653)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791)
+	... 71 common frames omitted
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'jpaSharedEM_entityManagerFactory': Cannot resolve reference to bean 'entityManagerFactory' while setting constructor argument
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveReference(BeanDefinitionValueResolver.java:377)
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveValueIfNecessary(BeanDefinitionValueResolver.java:135)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveConstructorArguments(ConstructorResolver.java:691)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:513)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1375)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1205)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveReference(BeanDefinitionValueResolver.java:365)
+	... 84 common frames omitted
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: com/hospital/hms/module/appointment/entity/Appointment
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1826)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:607)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveReference(BeanDefinitionValueResolver.java:365)
+	... 96 common frames omitted
+Caused by: java.lang.NoClassDefFoundError: com/hospital/hms/module/appointment/entity/Appointment
+	at java.base/java.lang.Class.getDeclaredMethods0(Native Method)
+	at java.base/java.lang.Class.privateGetDeclaredMethods(Class.java:3580)
+	at java.base/java.lang.Class.getDeclaredMethods(Class.java:2678)
+	at org.hibernate.annotations.common.reflection.java.JavaXClass.getDeclaredMethodProperties(JavaXClass.java:134)
+	at org.hibernate.annotations.common.reflection.java.JavaXClass.getDeclaredProperties(JavaXClass.java:172)
+	at org.hibernate.annotations.common.reflection.java.JavaXClass.getDeclaredProperties(JavaXClass.java:164)
+	at org.hibernate.boot.model.internal.InheritanceState.determineDefaultAccessType(InheritanceState.java:269)
+	at org.hibernate.boot.model.internal.InheritanceState.getElementsToProcess(InheritanceState.java:226)
+	at org.hibernate.boot.model.internal.InheritanceState.postProcess(InheritanceState.java:162)
+	at org.hibernate.boot.model.internal.EntityBinder.handleIdentifier(EntityBinder.java:410)
+	at org.hibernate.boot.model.internal.EntityBinder.bindEntityClass(EntityBinder.java:251)
+	at org.hibernate.boot.model.internal.AnnotationBinder.bindClass(AnnotationBinder.java:404)
+	at org.hibernate.boot.model.source.internal.annotations.AnnotationMetadataSourceProcessorImpl.processEntityHierarchies(AnnotationMetadataSourceProcessorImpl.java:266)
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess$1.processEntityHierarchies(MetadataBuildingProcess.java:281)
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:324)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1442)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1513)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:390)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:419)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:400)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:366)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1873)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1822)
+	... 103 common frames omitted
+Caused by: java.lang.ClassNotFoundException: com.hospital.hms.module.appointment.entity.Appointment
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	at java.base/java.lang.Class.forName0(Native Method)
+	at java.base/java.lang.Class.forName(Class.java:536)
+	at java.base/java.lang.Class.forName(Class.java:515)
+	at org.springframework.boot.devtools.restart.classloader.RestartClassLoader.loadClass(RestartClassLoader.java:121)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	... 127 common frames omitted
+2026-02-25 08:53:32.185 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Starting HospitalManagementSystemApplication using Java 21.0.10 with PID 320402 (/home/sharedproject/hms/backend/target/classes started by rimanshi in /home/sharedproject/hms)
+2026-02-25 08:53:32.205 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-25 08:53:36.901 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-25 08:53:36.902 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-02-25 08:53:36.932 [restartedMain] INFO  o.a.c.c.C.[Tomcat-1].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-25 08:53:37.079 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-17 - Starting...
+2026-02-25 08:53:37.226 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-17 - Added connection org.postgresql.jdbc.PgConnection@5b26ff29
+2026-02-25 08:53:37.227 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-17 - Start completed.
+2026-02-25 08:53:37.299 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-02-25 08:53:37.448 [restartedMain] ERROR o.s.b.w.e.tomcat.TomcatStarter - Error starting Tomcat context. Exception: org.springframework.beans.factory.UnsatisfiedDependencyException. Message: Error creating bean with name 'jwtAuthenticationFilter' defined in file [/home/sharedproject/hms/backend/target/classes/com/hospital/hms/common/security/JwtAuthenticationFilter.class]: Unsatisfied dependency expressed through constructor parameter 1: Error creating bean with name 'customUserDetailsService' defined in file [/home/sharedproject/hms/backend/target/classes/com/hospital/hms/common/security/CustomUserDetailsService.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'userRepository' defined in com.hospital.hms.module.auth.repository.UserRepository defined in @EnableJpaRepositories declared on HospitalManagementSystemApplication: Cannot resolve reference to bean 'jpaSharedEM_entityManagerFactory' while setting bean property 'entityManager'
+2026-02-25 08:53:37.456 [restartedMain] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-02-25 08:53:37.461 [restartedMain] WARN  o.a.c.loader.WebappClassLoaderBase - The web application [ROOT] appears to have started a thread named [HikariPool-17:housekeeper] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/jdk.internal.misc.Unsafe.park(Native Method)
+ java.base/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
+ java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1797)
+ java.base/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1182)
+ java.base/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:899)
+ java.base/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1070)
+ java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1130)
+ java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+ java.base/java.lang.Thread.run(Thread.java:1583)
+2026-02-25 08:53:37.465 [restartedMain] WARN  o.a.c.loader.WebappClassLoaderBase - The web application [ROOT] appears to have started a thread named [HikariPool-17:connection-adder] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/jdk.internal.misc.Unsafe.convEndian(Unsafe.java:3818)
+ java.base/jdk.internal.misc.Unsafe.putIntUnaligned(Unsafe.java:3698)
+ java.base/java.lang.invoke.VarHandleByteArrayAsInts$ArrayHandle.set(VarHandleByteArrayAsInts.java:126)
+ java.base/sun.security.provider.ByteArrayAccess.i2bBig4(ByteArrayAccess.java:132)
+ java.base/sun.security.provider.SHA2.implDigest(SHA2.java:112)
+ java.base/sun.security.provider.DigestBase.engineDigest(DigestBase.java:205)
+ java.base/java.security.MessageDigest$Delegate.engineDigest(MessageDigest.java:679)
+ java.base/java.security.MessageDigest.digest(MessageDigest.java:414)
+ java.base/com.sun.crypto.provider.HmacCore.engineDoFinal(HmacCore.java:240)
+ java.base/javax.crypto.Mac.doFinal(Mac.java:581)
+ java.base/javax.crypto.Mac.doFinal(Mac.java:624)
+ java.base/com.sun.crypto.provider.PBKDF2KeyImpl.deriveKey(PBKDF2KeyImpl.java:200)
+ java.base/com.sun.crypto.provider.PBKDF2KeyImpl.<init>(PBKDF2KeyImpl.java:114)
+ java.base/com.sun.crypto.provider.PBKDF2Core.engineGenerateSecret(PBKDF2Core.java:68)
+ java.base/javax.crypto.SecretKeyFactory.generateSecret(SecretKeyFactory.java:339)
+ org.postgresql.shaded.com.ongres.scram.common.CryptoUtil.hi(CryptoUtil.java:70)
+ org.postgresql.shaded.com.ongres.scram.common.ScramMechanism.saltedPassword(ScramMechanism.java:226)
+ org.postgresql.shaded.com.ongres.scram.common.ScramFunctions.saltedPassword(ScramFunctions.java:46)
+ org.postgresql.shaded.com.ongres.scram.client.ClientFinalProcessor.<init>(ClientFinalProcessor.java:72)
+ org.postgresql.shaded.com.ongres.scram.client.ServerFirstProcessor.clientFinalProcessor(ServerFirstProcessor.java:59)
+ org.postgresql.shaded.com.ongres.scram.client.ScramClient.clientFinalMessage(ScramClient.java:185)
+ org.postgresql.core.v3.ScramAuthenticator.handleAuthenticationSASLContinue(ScramAuthenticator.java:158)
+ org.postgresql.core.v3.ConnectionFactoryImpl.doAuthentication(ConnectionFactoryImpl.java:955)
+ org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:234)
+ org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+ org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+ org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:290)
+ org.postgresql.Driver.makeConnection(Driver.java:448)
+ org.postgresql.Driver.connect(Driver.java:298)
+ com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+ com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+ com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+ com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+ com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+ com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+ java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+ java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+ java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+ java.base/java.lang.Thread.run(Thread.java:1583)
+2026-02-25 08:53:37.468 [restartedMain] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server
+2026-02-25 08:53:37.471 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-17 - Shutdown initiated...
+2026-02-25 08:53:37.503 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-17 - Shutdown completed.
+2026-02-25 08:53:37.511 [restartedMain] ERROR o.s.boot.SpringApplication - Application run failed
+org.springframework.context.ApplicationContextException: Unable to start web server
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.onRefresh(ServletWebServerApplicationContext.java:170)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:621)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350)
+	at com.hospital.hms.HospitalManagementSystemApplication.main(HospitalManagementSystemApplication.java:14)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+Caused by: org.springframework.boot.web.server.WebServerException: Unable to start embedded Tomcat
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:147)
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.<init>(TomcatWebServer.java:107)
+	at org.springframework.boot.web.embedded.tomcat.TomcatServletWebServerFactory.getTomcatWebServer(TomcatServletWebServerFactory.java:517)
+	at org.springframework.boot.web.embedded.tomcat.TomcatServletWebServerFactory.getWebServer(TomcatServletWebServerFactory.java:219)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.createWebServer(ServletWebServerApplicationContext.java:193)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.onRefresh(ServletWebServerApplicationContext.java:167)
+	... 11 common frames omitted
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'jwtAuthenticationFilter' defined in file [/home/sharedproject/hms/backend/target/classes/com/hospital/hms/common/security/JwtAuthenticationFilter.class]: Unsatisfied dependency expressed through constructor parameter 1: Error creating bean with name 'customUserDetailsService' defined in file [/home/sharedproject/hms/backend/target/classes/com/hospital/hms/common/security/CustomUserDetailsService.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'userRepository' defined in com.hospital.hms.module.auth.repository.UserRepository defined in @EnableJpaRepositories declared on HospitalManagementSystemApplication: Cannot resolve reference to bean 'jpaSharedEM_entityManagerFactory' while setting bean property 'entityManager'
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:804)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:240)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1395)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1232)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207)
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.getOrderedBeansOfType(ServletContextInitializerBeans.java:230)
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.addAsRegistrationBean(ServletContextInitializerBeans.java:184)
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.addAsRegistrationBean(ServletContextInitializerBeans.java:179)
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.addAdaptableBeans(ServletContextInitializerBeans.java:164)
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.<init>(ServletContextInitializerBeans.java:96)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.getServletContextInitializerBeans(ServletWebServerApplicationContext.java:271)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.selfInitialize(ServletWebServerApplicationContext.java:245)
+	at org.springframework.boot.web.embedded.tomcat.TomcatStarter.onStartup(TomcatStarter.java:52)
+	at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4452)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1201)
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1191)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:81)
+	at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+	at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:747)
+	at org.apache.catalina.core.StandardHost.startInternal(StandardHost.java:783)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1201)
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1191)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:81)
+	at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+	at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:747)
+	at org.apache.catalina.core.StandardEngine.startInternal(StandardEngine.java:201)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.core.StandardService.startInternal(StandardService.java:410)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.core.StandardServer.startInternal(StandardServer.java:868)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.startup.Tomcat.start(Tomcat.java:436)
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:128)
+	... 16 common frames omitted
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'customUserDetailsService' defined in file [/home/sharedproject/hms/backend/target/classes/com/hospital/hms/common/security/CustomUserDetailsService.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'userRepository' defined in com.hospital.hms.module.auth.repository.UserRepository defined in @EnableJpaRepositories declared on HospitalManagementSystemApplication: Cannot resolve reference to bean 'jpaSharedEM_entityManagerFactory' while setting bean property 'entityManager'
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:804)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:240)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1395)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1232)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1770)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1653)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791)
+	... 57 common frames omitted
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'userRepository' defined in com.hospital.hms.module.auth.repository.UserRepository defined in @EnableJpaRepositories declared on HospitalManagementSystemApplication: Cannot resolve reference to bean 'jpaSharedEM_entityManagerFactory' while setting bean property 'entityManager'
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveReference(BeanDefinitionValueResolver.java:377)
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveValueIfNecessary(BeanDefinitionValueResolver.java:135)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.applyPropertyValues(AbstractAutowireCapableBeanFactory.java:1725)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1474)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:606)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1708)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1653)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791)
+	... 71 common frames omitted
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'jpaSharedEM_entityManagerFactory': Cannot resolve reference to bean 'entityManagerFactory' while setting constructor argument
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveReference(BeanDefinitionValueResolver.java:377)
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveValueIfNecessary(BeanDefinitionValueResolver.java:135)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveConstructorArguments(ConstructorResolver.java:691)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:513)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1375)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1205)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveReference(BeanDefinitionValueResolver.java:365)
+	... 84 common frames omitted
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: com/hospital/hms/module/appointment/entity/Appointment
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1826)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:607)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveReference(BeanDefinitionValueResolver.java:365)
+	... 96 common frames omitted
+Caused by: java.lang.NoClassDefFoundError: com/hospital/hms/module/appointment/entity/Appointment
+	at java.base/java.lang.Class.getDeclaredMethods0(Native Method)
+	at java.base/java.lang.Class.privateGetDeclaredMethods(Class.java:3580)
+	at java.base/java.lang.Class.getDeclaredMethods(Class.java:2678)
+	at org.hibernate.annotations.common.reflection.java.JavaXClass.getDeclaredMethodProperties(JavaXClass.java:134)
+	at org.hibernate.annotations.common.reflection.java.JavaXClass.getDeclaredProperties(JavaXClass.java:172)
+	at org.hibernate.annotations.common.reflection.java.JavaXClass.getDeclaredProperties(JavaXClass.java:164)
+	at org.hibernate.boot.model.internal.InheritanceState.determineDefaultAccessType(InheritanceState.java:269)
+	at org.hibernate.boot.model.internal.InheritanceState.getElementsToProcess(InheritanceState.java:226)
+	at org.hibernate.boot.model.internal.InheritanceState.postProcess(InheritanceState.java:162)
+	at org.hibernate.boot.model.internal.EntityBinder.handleIdentifier(EntityBinder.java:410)
+	at org.hibernate.boot.model.internal.EntityBinder.bindEntityClass(EntityBinder.java:251)
+	at org.hibernate.boot.model.internal.AnnotationBinder.bindClass(AnnotationBinder.java:404)
+	at org.hibernate.boot.model.source.internal.annotations.AnnotationMetadataSourceProcessorImpl.processEntityHierarchies(AnnotationMetadataSourceProcessorImpl.java:266)
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess$1.processEntityHierarchies(MetadataBuildingProcess.java:281)
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:324)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1442)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1513)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:390)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:419)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:400)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:366)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1873)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1822)
+	... 103 common frames omitted
+Caused by: java.lang.ClassNotFoundException: com.hospital.hms.module.appointment.entity.Appointment
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	at java.base/java.lang.Class.forName0(Native Method)
+	at java.base/java.lang.Class.forName(Class.java:536)
+	at java.base/java.lang.Class.forName(Class.java:515)
+	at org.springframework.boot.devtools.restart.classloader.RestartClassLoader.loadClass(RestartClassLoader.java:121)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	... 127 common frames omitted
+2026-02-25 08:53:41.613 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Starting HospitalManagementSystemApplication using Java 21.0.10 with PID 320402 (/home/sharedproject/hms/backend/target/classes started by rimanshi in /home/sharedproject/hms)
+2026-02-25 08:53:41.613 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-25 08:53:42.898 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-25 08:53:42.900 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-02-25 08:53:42.926 [restartedMain] INFO  o.a.c.c.C.[Tomcat-2].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-25 08:53:43.242 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-18 - Starting...
+2026-02-25 08:53:43.513 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-18 - Added connection org.postgresql.jdbc.PgConnection@b716111
+2026-02-25 08:53:43.517 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-18 - Start completed.
+2026-02-25 08:53:43.531 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-02-25 08:53:48.261 [restartedMain] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'appointmentController': Lookup method resolution failed
+2026-02-25 08:53:48.263 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-18 - Shutdown initiated...
+2026-02-25 08:53:48.284 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-18 - Shutdown completed.
+2026-02-25 08:53:48.285 [restartedMain] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-02-25 08:53:48.315 [restartedMain] ERROR o.s.boot.SpringApplication - Application run failed
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'appointmentController': Lookup method resolution failed
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.checkLookupMethods(AutowiredAnnotationBeanPostProcessor.java:498)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.determineCandidateConstructors(AutowiredAnnotationBeanPostProcessor.java:368)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.determineConstructorsFromBeanPostProcessors(AbstractAutowireCapableBeanFactory.java:1334)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1229)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1228)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1194)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1130)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:990)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350)
+	at com.hospital.hms.HospitalManagementSystemApplication.main(HospitalManagementSystemApplication.java:14)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+Caused by: java.lang.IllegalStateException: Failed to introspect Class [com.hospital.hms.module.appointment.controller.AppointmentController] from ClassLoader [org.springframework.boot.devtools.restart.classloader.RestartClassLoader@483cd3e7]
+	at org.springframework.util.ReflectionUtils.getDeclaredMethods(ReflectionUtils.java:483)
+	at org.springframework.util.ReflectionUtils.doWithLocalMethods(ReflectionUtils.java:320)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.checkLookupMethods(AutowiredAnnotationBeanPostProcessor.java:476)
+	... 24 common frames omitted
+Caused by: java.lang.NoClassDefFoundError: com/hospital/hms/module/appointment/dto/AppointmentRequest
+	at java.base/java.lang.Class.getDeclaredMethods0(Native Method)
+	at java.base/java.lang.Class.privateGetDeclaredMethods(Class.java:3580)
+	at java.base/java.lang.Class.getDeclaredMethods(Class.java:2678)
+	at org.springframework.util.ReflectionUtils.getDeclaredMethods(ReflectionUtils.java:465)
+	... 26 common frames omitted
+Caused by: java.lang.ClassNotFoundException: com.hospital.hms.module.appointment.dto.AppointmentRequest
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	at java.base/java.lang.Class.forName0(Native Method)
+	at java.base/java.lang.Class.forName(Class.java:536)
+	at java.base/java.lang.Class.forName(Class.java:515)
+	at org.springframework.boot.devtools.restart.classloader.RestartClassLoader.loadClass(RestartClassLoader.java:121)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	... 30 common frames omitted
+2026-02-25 08:56:27.948 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Starting HospitalManagementSystemApplication using Java 21.0.10 with PID 320402 (/home/sharedproject/hms/backend/target/classes started by rimanshi in /home/sharedproject/hms)
+2026-02-25 08:56:27.957 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-25 08:56:31.570 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-25 08:56:31.571 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-02-25 08:56:31.602 [restartedMain] INFO  o.a.c.c.C.[Tomcat-3].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-25 08:56:31.881 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-19 - Starting...
+2026-02-25 08:56:32.105 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-19 - Added connection org.postgresql.jdbc.PgConnection@21924e51
+2026-02-25 08:56:32.165 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-19 - Start completed.
+2026-02-25 08:56:32.298 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-02-25 08:56:32.510 [restartedMain] ERROR o.s.b.w.e.tomcat.TomcatStarter - Error starting Tomcat context. Exception: org.springframework.beans.factory.UnsatisfiedDependencyException. Message: Error creating bean with name 'jwtAuthenticationFilter' defined in file [/home/sharedproject/hms/backend/target/classes/com/hospital/hms/common/security/JwtAuthenticationFilter.class]: Unsatisfied dependency expressed through constructor parameter 1: Error creating bean with name 'customUserDetailsService' defined in file [/home/sharedproject/hms/backend/target/classes/com/hospital/hms/common/security/CustomUserDetailsService.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'userRepository' defined in com.hospital.hms.module.auth.repository.UserRepository defined in @EnableJpaRepositories declared on HospitalManagementSystemApplication: Cannot resolve reference to bean 'jpaSharedEM_entityManagerFactory' while setting bean property 'entityManager'
+2026-02-25 08:56:32.513 [restartedMain] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-02-25 08:56:32.599 [restartedMain] WARN  o.a.c.loader.WebappClassLoaderBase - The web application [ROOT] appears to have started a thread named [HikariPool-19:housekeeper] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/jdk.internal.misc.Unsafe.park(Native Method)
+ java.base/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
+ java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1797)
+ java.base/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1182)
+ java.base/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:899)
+ java.base/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1070)
+ java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1130)
+ java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+ java.base/java.lang.Thread.run(Thread.java:1583)
+2026-02-25 08:56:32.680 [restartedMain] WARN  o.a.c.loader.WebappClassLoaderBase - The web application [ROOT] appears to have started a thread named [HikariPool-19:connection-adder] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/sun.security.provider.SHA2.implCompress0(SHA2.java:193)
+ java.base/sun.security.provider.SHA2.implCompress(SHA2.java:135)
+ java.base/sun.security.provider.SHA2.implDigest(SHA2.java:114)
+ java.base/sun.security.provider.DigestBase.engineDigest(DigestBase.java:205)
+ java.base/sun.security.provider.DigestBase.engineDigest(DigestBase.java:185)
+ java.base/java.security.MessageDigest$Delegate.engineDigest(MessageDigest.java:673)
+ java.base/java.security.MessageDigest.digest(MessageDigest.java:387)
+ java.base/com.sun.crypto.provider.HmacCore.engineDoFinal(HmacCore.java:233)
+ java.base/javax.crypto.Mac.doFinal(Mac.java:581)
+ java.base/javax.crypto.Mac.doFinal(Mac.java:624)
+ java.base/com.sun.crypto.provider.PBKDF2KeyImpl.deriveKey(PBKDF2KeyImpl.java:200)
+ java.base/com.sun.crypto.provider.PBKDF2KeyImpl.<init>(PBKDF2KeyImpl.java:114)
+ java.base/com.sun.crypto.provider.PBKDF2Core.engineGenerateSecret(PBKDF2Core.java:68)
+ java.base/javax.crypto.SecretKeyFactory.generateSecret(SecretKeyFactory.java:339)
+ org.postgresql.shaded.com.ongres.scram.common.CryptoUtil.hi(CryptoUtil.java:70)
+ org.postgresql.shaded.com.ongres.scram.common.ScramMechanism.saltedPassword(ScramMechanism.java:226)
+ org.postgresql.shaded.com.ongres.scram.common.ScramFunctions.saltedPassword(ScramFunctions.java:46)
+ org.postgresql.shaded.com.ongres.scram.client.ClientFinalProcessor.<init>(ClientFinalProcessor.java:72)
+ org.postgresql.shaded.com.ongres.scram.client.ServerFirstProcessor.clientFinalProcessor(ServerFirstProcessor.java:59)
+ org.postgresql.shaded.com.ongres.scram.client.ScramClient.clientFinalMessage(ScramClient.java:185)
+ org.postgresql.core.v3.ScramAuthenticator.handleAuthenticationSASLContinue(ScramAuthenticator.java:158)
+ org.postgresql.core.v3.ConnectionFactoryImpl.doAuthentication(ConnectionFactoryImpl.java:955)
+ org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:234)
+ org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+ org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+ org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:290)
+ org.postgresql.Driver.makeConnection(Driver.java:448)
+ org.postgresql.Driver.connect(Driver.java:298)
+ com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+ com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+ com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+ com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+ com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+ com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+ java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+ java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+ java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+ java.base/java.lang.Thread.run(Thread.java:1583)
+2026-02-25 08:56:32.681 [restartedMain] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server
+2026-02-25 08:56:32.682 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-19 - Shutdown initiated...
+2026-02-25 08:56:32.846 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-19 - Shutdown completed.
+2026-02-25 08:56:32.879 [restartedMain] ERROR o.s.boot.SpringApplication - Application run failed
+org.springframework.context.ApplicationContextException: Unable to start web server
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.onRefresh(ServletWebServerApplicationContext.java:170)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:621)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350)
+	at com.hospital.hms.HospitalManagementSystemApplication.main(HospitalManagementSystemApplication.java:14)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+Caused by: org.springframework.boot.web.server.WebServerException: Unable to start embedded Tomcat
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:147)
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.<init>(TomcatWebServer.java:107)
+	at org.springframework.boot.web.embedded.tomcat.TomcatServletWebServerFactory.getTomcatWebServer(TomcatServletWebServerFactory.java:517)
+	at org.springframework.boot.web.embedded.tomcat.TomcatServletWebServerFactory.getWebServer(TomcatServletWebServerFactory.java:219)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.createWebServer(ServletWebServerApplicationContext.java:193)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.onRefresh(ServletWebServerApplicationContext.java:167)
+	... 11 common frames omitted
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'jwtAuthenticationFilter' defined in file [/home/sharedproject/hms/backend/target/classes/com/hospital/hms/common/security/JwtAuthenticationFilter.class]: Unsatisfied dependency expressed through constructor parameter 1: Error creating bean with name 'customUserDetailsService' defined in file [/home/sharedproject/hms/backend/target/classes/com/hospital/hms/common/security/CustomUserDetailsService.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'userRepository' defined in com.hospital.hms.module.auth.repository.UserRepository defined in @EnableJpaRepositories declared on HospitalManagementSystemApplication: Cannot resolve reference to bean 'jpaSharedEM_entityManagerFactory' while setting bean property 'entityManager'
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:804)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:240)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1395)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1232)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207)
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.getOrderedBeansOfType(ServletContextInitializerBeans.java:230)
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.addAsRegistrationBean(ServletContextInitializerBeans.java:184)
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.addAsRegistrationBean(ServletContextInitializerBeans.java:179)
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.addAdaptableBeans(ServletContextInitializerBeans.java:164)
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.<init>(ServletContextInitializerBeans.java:96)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.getServletContextInitializerBeans(ServletWebServerApplicationContext.java:271)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.selfInitialize(ServletWebServerApplicationContext.java:245)
+	at org.springframework.boot.web.embedded.tomcat.TomcatStarter.onStartup(TomcatStarter.java:52)
+	at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4452)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1201)
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1191)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:81)
+	at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+	at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:747)
+	at org.apache.catalina.core.StandardHost.startInternal(StandardHost.java:783)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1201)
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1191)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:81)
+	at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+	at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:747)
+	at org.apache.catalina.core.StandardEngine.startInternal(StandardEngine.java:201)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.core.StandardService.startInternal(StandardService.java:410)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.core.StandardServer.startInternal(StandardServer.java:868)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.startup.Tomcat.start(Tomcat.java:436)
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:128)
+	... 16 common frames omitted
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'customUserDetailsService' defined in file [/home/sharedproject/hms/backend/target/classes/com/hospital/hms/common/security/CustomUserDetailsService.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'userRepository' defined in com.hospital.hms.module.auth.repository.UserRepository defined in @EnableJpaRepositories declared on HospitalManagementSystemApplication: Cannot resolve reference to bean 'jpaSharedEM_entityManagerFactory' while setting bean property 'entityManager'
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:804)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:240)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1395)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1232)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1770)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1653)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791)
+	... 57 common frames omitted
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'userRepository' defined in com.hospital.hms.module.auth.repository.UserRepository defined in @EnableJpaRepositories declared on HospitalManagementSystemApplication: Cannot resolve reference to bean 'jpaSharedEM_entityManagerFactory' while setting bean property 'entityManager'
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveReference(BeanDefinitionValueResolver.java:377)
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveValueIfNecessary(BeanDefinitionValueResolver.java:135)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.applyPropertyValues(AbstractAutowireCapableBeanFactory.java:1725)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1474)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:606)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1708)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1653)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791)
+	... 71 common frames omitted
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'jpaSharedEM_entityManagerFactory': Cannot resolve reference to bean 'entityManagerFactory' while setting constructor argument
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveReference(BeanDefinitionValueResolver.java:377)
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveValueIfNecessary(BeanDefinitionValueResolver.java:135)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveConstructorArguments(ConstructorResolver.java:691)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:513)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1375)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1205)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveReference(BeanDefinitionValueResolver.java:365)
+	... 84 common frames omitted
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: com/hospital/hms/module/appointment/entity/Appointment
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1826)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:607)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveReference(BeanDefinitionValueResolver.java:365)
+	... 96 common frames omitted
+Caused by: java.lang.NoClassDefFoundError: com/hospital/hms/module/appointment/entity/Appointment
+	at java.base/java.lang.Class.getDeclaredMethods0(Native Method)
+	at java.base/java.lang.Class.privateGetDeclaredMethods(Class.java:3580)
+	at java.base/java.lang.Class.getDeclaredMethods(Class.java:2678)
+	at org.hibernate.annotations.common.reflection.java.JavaXClass.getDeclaredMethodProperties(JavaXClass.java:134)
+	at org.hibernate.annotations.common.reflection.java.JavaXClass.getDeclaredProperties(JavaXClass.java:172)
+	at org.hibernate.annotations.common.reflection.java.JavaXClass.getDeclaredProperties(JavaXClass.java:164)
+	at org.hibernate.boot.model.internal.InheritanceState.determineDefaultAccessType(InheritanceState.java:269)
+	at org.hibernate.boot.model.internal.InheritanceState.getElementsToProcess(InheritanceState.java:226)
+	at org.hibernate.boot.model.internal.InheritanceState.postProcess(InheritanceState.java:162)
+	at org.hibernate.boot.model.internal.EntityBinder.handleIdentifier(EntityBinder.java:410)
+	at org.hibernate.boot.model.internal.EntityBinder.bindEntityClass(EntityBinder.java:251)
+	at org.hibernate.boot.model.internal.AnnotationBinder.bindClass(AnnotationBinder.java:404)
+	at org.hibernate.boot.model.source.internal.annotations.AnnotationMetadataSourceProcessorImpl.processEntityHierarchies(AnnotationMetadataSourceProcessorImpl.java:266)
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess$1.processEntityHierarchies(MetadataBuildingProcess.java:281)
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:324)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1442)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1513)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:390)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:419)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:400)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:366)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1873)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1822)
+	... 103 common frames omitted
+Caused by: java.lang.ClassNotFoundException: com.hospital.hms.module.appointment.entity.Appointment
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	at java.base/java.lang.Class.forName0(Native Method)
+	at java.base/java.lang.Class.forName(Class.java:536)
+	at java.base/java.lang.Class.forName(Class.java:515)
+	at org.springframework.boot.devtools.restart.classloader.RestartClassLoader.loadClass(RestartClassLoader.java:121)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	... 127 common frames omitted
+2026-02-25 08:56:36.979 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Starting HospitalManagementSystemApplication using Java 21.0.10 with PID 320402 (/home/sharedproject/hms/backend/target/classes started by rimanshi in /home/sharedproject/hms)
+2026-02-25 08:56:36.979 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-25 08:56:38.049 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-25 08:56:38.053 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-02-25 08:56:38.066 [restartedMain] INFO  o.a.c.c.C.[Tomcat-4].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-25 08:56:38.253 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-20 - Starting...
+2026-02-25 08:56:38.300 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-20 - Added connection org.postgresql.jdbc.PgConnection@1ba700c6
+2026-02-25 08:56:38.301 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-20 - Start completed.
+2026-02-25 08:56:38.310 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-02-25 08:56:43.544 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Started HospitalManagementSystemApplication in 6.748 seconds (process running for 85652.637)
+2026-02-25 08:56:43.561 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-02-25 08:56:43.561 [restartedMain] INFO  c.h.h.common.service.DataInitService - Starting Data Initialization...
+2026-02-25 08:56:43.562 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-02-25 08:56:43.563 [restartedMain] INFO  c.h.h.common.service.DataInitService - 📋 Initializing Roles...
+2026-02-25 08:56:43.678 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All roles already exist
+2026-02-25 08:56:43.679 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🏢 Initializing Departments...
+2026-02-25 08:56:43.829 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All departments already exist
+2026-02-25 08:56:43.830 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🔐 Initializing Permissions...
+2026-02-25 08:56:44.362 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All permissions already exist
+2026-02-25 08:56:44.363 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🏥 Initializing Hospital...
+2026-02-25 08:56:44.380 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Hospital already exists: YASHOKALA NARAYAN HEALTH CENTRE'
+2026-02-25 08:56:44.382 [restartedMain] INFO  c.h.h.common.service.DataInitService - 👤 Initializing Primary Admin User...
+2026-02-25 08:56:44.561 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Primary Admin already exists: admin
+2026-02-25 08:56:44.562 [restartedMain] INFO  c.h.h.common.service.DataInitService -    📝 Login credentials - Username: admin, Password: admin1234
+2026-02-25 08:56:44.562 [restartedMain] INFO  c.h.h.common.service.DataInitService - 👤 Initializing SuperAdmin (OPD)...
+2026-02-25 08:56:44.592 [restartedMain] INFO  c.h.h.common.service.DataInitService -    SuperAdmin (OPD) already exists: superadmin
+2026-02-25 08:56:44.592 [restartedMain] INFO  c.h.h.common.service.DataInitService -    📝 Login credentials - Username: superadmin, Password: admin1234
+2026-02-25 08:56:44.593 [restartedMain] INFO  c.h.h.common.service.DataInitService - 💊 Initializing Sample Medicines...
+2026-02-25 08:56:44.603 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Sample medicines already exist
+2026-02-25 08:56:44.604 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🧪 Initializing Lab Test Templates...
+2026-02-25 08:56:44.738 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All lab test templates already exist
+2026-02-25 08:56:44.738 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-02-25 08:56:44.740 [restartedMain] INFO  c.h.h.common.service.DataInitService - ✅ Data Initialization Completed Successfully!
+2026-02-25 08:56:44.741 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-02-25 08:56:46.847 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Starting HospitalManagementSystemApplication using Java 21.0.10 with PID 697919 (/home/sharedproject/hms/backend/target/classes started by rimanshi in /home/sharedproject/hms)
+2026-02-25 08:56:46.854 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-25 08:56:52.847 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-25 08:56:52.848 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-02-25 08:56:52.915 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-25 08:56:55.443 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-02-25 08:56:56.682 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@2b0d73ee
+2026-02-25 08:56:56.687 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-02-25 08:56:56.805 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-02-25 08:57:18.326 [restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2026-02-25 08:57:18.511 [restartedMain] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-02-25 08:57:18.562 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-02-25 08:57:18.608 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-02-25 08:57:18.732 [restartedMain] ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2026-02-25 08:57:51.001 [http-nio-8080-exec-2] INFO  o.a.c.c.C.[Tomcat-4].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-25 08:57:59.155 [http-nio-8080-exec-7] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 08:57:59.156 [http-nio-8080-exec-7] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 08:57:59.180 [http-nio-8080-exec-7] INFO  c.h.h.m.a.controller.AuthController - Login request received for username: admin
+2026-02-25 08:57:59.180 [http-nio-8080-exec-7] INFO  c.h.h.m.auth.service.AuthService - Login attempt for username: admin
+2026-02-25 08:57:59.384 [http-nio-8080-exec-7] INFO  c.h.h.m.auth.service.AuthService - Login successful for username: admin
+2026-02-25 08:58:09.704 [http-nio-8080-exec-6] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 08:58:09.704 [http-nio-8080-exec-6] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 08:58:09.739 [http-nio-8080-exec-2] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 08:58:09.739 [http-nio-8080-exec-2] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 08:59:01.398 [http-nio-8080-exec-10] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 08:59:01.405 [http-nio-8080-exec-10] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 08:59:01.455 [http-nio-8080-exec-8] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 08:59:01.455 [http-nio-8080-exec-8] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 09:18:56.614 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Starting HospitalManagementSystemApplication using Java 21.0.10 with PID 3356 (/home/sharedproject/hms/backend/target/classes started by rimanshi in /home/sharedproject/hms)
+2026-02-25 09:18:56.619 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-25 09:19:03.897 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-25 09:19:03.899 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-02-25 09:19:04.043 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-25 09:19:06.895 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-02-25 09:19:08.672 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4a0e1770
+2026-02-25 09:19:08.684 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-02-25 09:19:08.891 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-02-25 09:19:21.127 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Started HospitalManagementSystemApplication in 26.046 seconds (process running for 29.61)
+2026-02-25 09:19:21.154 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-02-25 09:19:21.154 [restartedMain] INFO  c.h.h.common.service.DataInitService - Starting Data Initialization...
+2026-02-25 09:19:21.155 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-02-25 09:19:21.155 [restartedMain] INFO  c.h.h.common.service.DataInitService - 📋 Initializing Roles...
+2026-02-25 09:19:21.315 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All roles already exist
+2026-02-25 09:19:21.316 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🏢 Initializing Departments...
+2026-02-25 09:19:21.405 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All departments already exist
+2026-02-25 09:19:21.406 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🔐 Initializing Permissions...
+2026-02-25 09:19:21.743 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All permissions already exist
+2026-02-25 09:19:21.746 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🏥 Initializing Hospital...
+2026-02-25 09:19:21.759 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Hospital already exists: YASHOKALA NARAYAN HEALTH CENTRE'
+2026-02-25 09:19:21.760 [restartedMain] INFO  c.h.h.common.service.DataInitService - 👤 Initializing Primary Admin User...
+2026-02-25 09:19:21.819 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Primary Admin already exists: admin
+2026-02-25 09:19:21.820 [restartedMain] INFO  c.h.h.common.service.DataInitService -    📝 Login credentials - Username: admin, Password: admin1234
+2026-02-25 09:19:21.821 [restartedMain] INFO  c.h.h.common.service.DataInitService - 👤 Initializing SuperAdmin (OPD)...
+2026-02-25 09:19:21.845 [restartedMain] INFO  c.h.h.common.service.DataInitService -    SuperAdmin (OPD) already exists: superadmin
+2026-02-25 09:19:21.845 [restartedMain] INFO  c.h.h.common.service.DataInitService -    📝 Login credentials - Username: superadmin, Password: admin1234
+2026-02-25 09:19:21.845 [restartedMain] INFO  c.h.h.common.service.DataInitService - 💊 Initializing Sample Medicines...
+2026-02-25 09:19:21.863 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Sample medicines already exist
+2026-02-25 09:19:21.864 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🧪 Initializing Lab Test Templates...
+2026-02-25 09:19:21.961 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All lab test templates already exist
+2026-02-25 09:19:21.961 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-02-25 09:19:21.961 [restartedMain] INFO  c.h.h.common.service.DataInitService - ✅ Data Initialization Completed Successfully!
+2026-02-25 09:19:21.961 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-02-25 09:24:12.763 [http-nio-8080-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-25 09:24:19.928 [http-nio-8080-exec-1] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 09:24:19.930 [http-nio-8080-exec-1] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 09:24:20.075 [http-nio-8080-exec-1] INFO  c.h.h.m.a.controller.AuthController - Login request received for username: admin
+2026-02-25 09:24:20.075 [http-nio-8080-exec-1] INFO  c.h.h.m.auth.service.AuthService - Login attempt for username: admin
+2026-02-25 09:24:20.399 [http-nio-8080-exec-1] INFO  c.h.h.m.auth.service.AuthService - Login successful for username: admin
+2026-02-25 10:04:09.709 [http-nio-8080-exec-9] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 10:04:09.713 [http-nio-8080-exec-9] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 10:04:09.731 [http-nio-8080-exec-9] INFO  c.h.h.m.a.controller.AuthController - Login request received for username: admin
+2026-02-25 10:04:09.731 [http-nio-8080-exec-9] INFO  c.h.h.m.auth.service.AuthService - Login attempt for username: admin
+2026-02-25 10:04:09.867 [http-nio-8080-exec-9] INFO  c.h.h.m.auth.service.AuthService - Login successful for username: admin
+2026-02-25 10:16:16.228 [http-nio-8080-exec-1] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 10:16:16.256 [http-nio-8080-exec-1] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 10:16:16.266 [http-nio-8080-exec-1] INFO  c.h.h.m.a.controller.AuthController - Login request received for username: admin
+2026-02-25 10:16:16.266 [http-nio-8080-exec-1] INFO  c.h.h.m.auth.service.AuthService - Login attempt for username: admin
+2026-02-25 10:16:16.456 [http-nio-8080-exec-1] INFO  c.h.h.m.auth.service.AuthService - Login successful for username: admin
+2026-02-25 10:21:21.080 [http-nio-8080-exec-7] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 10:21:21.082 [http-nio-8080-exec-7] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 10:21:21.084 [http-nio-8080-exec-7] INFO  c.h.h.m.a.controller.AuthController - Login request received for username: doc1
+2026-02-25 10:21:21.084 [http-nio-8080-exec-7] INFO  c.h.h.m.auth.service.AuthService - Login attempt for username: doc1
+2026-02-25 10:21:21.196 [http-nio-8080-exec-7] INFO  c.h.h.m.auth.service.AuthService - Login successful for username: doc1
+2026-02-25 10:21:37.367 [http-nio-8080-exec-8] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 10:21:37.367 [http-nio-8080-exec-8] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 10:21:37.442 [http-nio-8080-exec-10] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 10:21:37.442 [http-nio-8080-exec-10] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 10:55:55.829 [http-nio-8080-exec-9] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 10:55:55.830 [http-nio-8080-exec-9] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 10:55:55.848 [http-nio-8080-exec-9] INFO  c.h.h.m.a.controller.AuthController - Login request received for username: admin
+2026-02-25 10:55:55.857 [http-nio-8080-exec-9] INFO  c.h.h.m.auth.service.AuthService - Login attempt for username: admin
+2026-02-25 10:55:56.079 [http-nio-8080-exec-9] INFO  c.h.h.m.auth.service.AuthService - Login successful for username: admin
+2026-02-25 11:58:23.353 [http-nio-8080-exec-2] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 11:58:23.367 [http-nio-8080-exec-2] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 11:58:23.384 [http-nio-8080-exec-2] INFO  c.h.h.m.a.controller.AuthController - Login request received for username: doc1
+2026-02-25 11:58:23.384 [http-nio-8080-exec-2] INFO  c.h.h.m.auth.service.AuthService - Login attempt for username: doc1
+2026-02-25 11:58:23.524 [http-nio-8080-exec-2] INFO  c.h.h.m.auth.service.AuthService - Login successful for username: doc1
+2026-02-25 11:59:23.338 [http-nio-8080-exec-1] WARN  c.h.h.c.s.AuthorizationService - Access denied: User 9 cannot READ in department LAB
+2026-02-25 11:59:23.370 [http-nio-8080-exec-8] WARN  c.h.h.c.s.AuthorizationService - Access denied: User 9 cannot READ in department LAB
+2026-02-25 12:05:39.343 [http-nio-8080-exec-4] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 12:05:39.348 [http-nio-8080-exec-4] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 12:05:39.353 [http-nio-8080-exec-4] INFO  c.h.h.m.a.controller.AuthController - Login request received for username: doc1
+2026-02-25 12:05:39.361 [http-nio-8080-exec-4] INFO  c.h.h.m.auth.service.AuthService - Login attempt for username: doc1
+2026-02-25 12:05:39.570 [http-nio-8080-exec-4] INFO  c.h.h.m.auth.service.AuthService - Login successful for username: doc1
+2026-02-25 12:10:49.370 [http-nio-8080-exec-4] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 12:10:49.371 [http-nio-8080-exec-4] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 12:10:49.373 [http-nio-8080-exec-4] INFO  c.h.h.m.a.controller.AuthController - Login request received for username: doc1
+2026-02-25 12:10:49.373 [http-nio-8080-exec-4] INFO  c.h.h.m.auth.service.AuthService - Login attempt for username: doc1
+2026-02-25 12:10:49.511 [http-nio-8080-exec-4] INFO  c.h.h.m.auth.service.AuthService - Login successful for username: doc1
+2026-02-25 12:18:12.253 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-02-25 12:18:12.337 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-02-25 12:18:12.717 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Starting HospitalManagementSystemApplication using Java 21.0.10 with PID 3356 (/home/sharedproject/hms/backend/target/classes started by rimanshi in /home/sharedproject/hms)
+2026-02-25 12:18:12.719 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-25 12:18:15.651 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-25 12:18:15.664 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-02-25 12:18:15.702 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-25 12:18:15.945 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2026-02-25 12:18:15.996 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@f28bf16
+2026-02-25 12:18:15.997 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2026-02-25 12:18:16.015 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-02-25 12:18:16.719 [restartedMain] WARN  o.s.b.a.s.s.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 7bb90fa6-9b0d-4c27-8c6c-59a8d60b4db2
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-02-25 12:18:17.088 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Started HospitalManagementSystemApplication in 4.544 seconds (process running for 10765.571)
+2026-02-25 12:18:29.603 [Thread-7] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2026-02-25 12:18:29.618 [Thread-7] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+2026-02-25 12:18:29.940 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Starting HospitalManagementSystemApplication using Java 21.0.10 with PID 3356 (/home/sharedproject/hms/backend/target/classes started by rimanshi in /home/sharedproject/hms)
+2026-02-25 12:18:29.941 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-25 12:18:32.470 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-25 12:18:32.472 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-02-25 12:18:32.493 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-25 12:18:32.647 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Starting...
+2026-02-25 12:18:32.728 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-3 - Added connection org.postgresql.jdbc.PgConnection@295a60a7
+2026-02-25 12:18:32.728 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Start completed.
+2026-02-25 12:18:32.732 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-02-25 12:18:40.190 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Started HospitalManagementSystemApplication in 10.368 seconds (process running for 10788.674)
+2026-02-25 12:18:40.202 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-02-25 12:18:40.203 [restartedMain] INFO  c.h.h.common.service.DataInitService - Starting Data Initialization...
+2026-02-25 12:18:40.203 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-02-25 12:18:40.203 [restartedMain] INFO  c.h.h.common.service.DataInitService - 📋 Initializing Roles...
+2026-02-25 12:18:40.307 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All roles already exist
+2026-02-25 12:18:40.307 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🏢 Initializing Departments...
+2026-02-25 12:18:40.403 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All departments already exist
+2026-02-25 12:18:40.403 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🔐 Initializing Permissions...
+2026-02-25 12:18:40.833 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All permissions already exist
+2026-02-25 12:18:40.834 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🏥 Initializing Hospital...
+2026-02-25 12:18:40.845 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Hospital already exists: YASHOKALA NARAYAN HEALTH CENTRE'
+2026-02-25 12:18:40.846 [restartedMain] INFO  c.h.h.common.service.DataInitService - 👤 Initializing Primary Admin User...
+2026-02-25 12:18:40.874 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Primary Admin already exists: admin
+2026-02-25 12:18:40.874 [restartedMain] INFO  c.h.h.common.service.DataInitService -    📝 Login credentials - Username: admin, Password: admin1234
+2026-02-25 12:18:40.874 [restartedMain] INFO  c.h.h.common.service.DataInitService - 👤 Initializing SuperAdmin (OPD)...
+2026-02-25 12:18:40.899 [restartedMain] INFO  c.h.h.common.service.DataInitService -    SuperAdmin (OPD) already exists: superadmin
+2026-02-25 12:18:40.899 [restartedMain] INFO  c.h.h.common.service.DataInitService -    📝 Login credentials - Username: superadmin, Password: admin1234
+2026-02-25 12:18:40.899 [restartedMain] INFO  c.h.h.common.service.DataInitService - 💊 Initializing Sample Medicines...
+2026-02-25 12:18:40.908 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Sample medicines already exist
+2026-02-25 12:18:40.908 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🧪 Initializing Lab Test Templates...
+2026-02-25 12:18:41.141 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All lab test templates already exist
+2026-02-25 12:18:41.141 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-02-25 12:18:41.141 [restartedMain] INFO  c.h.h.common.service.DataInitService - ✅ Data Initialization Completed Successfully!
+2026-02-25 12:18:41.141 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-02-25 12:23:15.945 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-25 12:24:30.288 [Thread-11] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Shutdown initiated...
+2026-02-25 12:24:30.301 [Thread-11] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Shutdown completed.
+2026-02-25 12:24:31.087 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Starting HospitalManagementSystemApplication using Java 21.0.10 with PID 3356 (/home/sharedproject/hms/backend/target/classes started by rimanshi in /home/sharedproject/hms)
+2026-02-25 12:24:31.088 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-25 12:24:33.283 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-25 12:24:33.283 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-02-25 12:24:33.306 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-25 12:24:33.417 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Starting...
+2026-02-25 12:24:33.466 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - Added connection org.postgresql.jdbc.PgConnection@76f6bc30
+2026-02-25 12:24:33.466 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Start completed.
+2026-02-25 12:24:33.471 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-02-25 12:24:36.874 [restartedMain] INFO  c.h.h.HospitalManagementSystemApplication - Started HospitalManagementSystemApplication in 5.884 seconds (process running for 11145.358)
+2026-02-25 12:24:36.883 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-02-25 12:24:36.884 [restartedMain] INFO  c.h.h.common.service.DataInitService - Starting Data Initialization...
+2026-02-25 12:24:36.885 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-02-25 12:24:36.885 [restartedMain] INFO  c.h.h.common.service.DataInitService - 📋 Initializing Roles...
+2026-02-25 12:24:36.968 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All roles already exist
+2026-02-25 12:24:36.968 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🏢 Initializing Departments...
+2026-02-25 12:24:37.027 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All departments already exist
+2026-02-25 12:24:37.027 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🔐 Initializing Permissions...
+2026-02-25 12:24:37.160 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All permissions already exist
+2026-02-25 12:24:37.160 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🏥 Initializing Hospital...
+2026-02-25 12:24:37.165 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Hospital already exists: YASHOKALA NARAYAN HEALTH CENTRE'
+2026-02-25 12:24:37.166 [restartedMain] INFO  c.h.h.common.service.DataInitService - 👤 Initializing Primary Admin User...
+2026-02-25 12:24:37.183 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Primary Admin already exists: admin
+2026-02-25 12:24:37.183 [restartedMain] INFO  c.h.h.common.service.DataInitService -    📝 Login credentials - Username: admin, Password: admin1234
+2026-02-25 12:24:37.183 [restartedMain] INFO  c.h.h.common.service.DataInitService - 👤 Initializing SuperAdmin (OPD)...
+2026-02-25 12:24:37.200 [restartedMain] INFO  c.h.h.common.service.DataInitService -    SuperAdmin (OPD) already exists: superadmin
+2026-02-25 12:24:37.200 [restartedMain] INFO  c.h.h.common.service.DataInitService -    📝 Login credentials - Username: superadmin, Password: admin1234
+2026-02-25 12:24:37.201 [restartedMain] INFO  c.h.h.common.service.DataInitService - 💊 Initializing Sample Medicines...
+2026-02-25 12:24:37.215 [restartedMain] INFO  c.h.h.common.service.DataInitService -    Sample medicines already exist
+2026-02-25 12:24:37.215 [restartedMain] INFO  c.h.h.common.service.DataInitService - 🧪 Initializing Lab Test Templates...
+2026-02-25 12:24:37.337 [restartedMain] INFO  c.h.h.common.service.DataInitService -    All lab test templates already exist
+2026-02-25 12:24:37.337 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-02-25 12:24:37.337 [restartedMain] INFO  c.h.h.common.service.DataInitService - ✅ Data Initialization Completed Successfully!
+2026-02-25 12:24:37.337 [restartedMain] INFO  c.h.h.common.service.DataInitService - ========================================
+2026-02-25 12:25:54.763 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-25 12:25:54.780 [http-nio-8080-exec-2] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 12:25:54.781 [http-nio-8080-exec-2] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 12:25:54.794 [http-nio-8080-exec-2] INFO  c.h.h.m.a.controller.AuthController - Login request received for username: doc1
+2026-02-25 12:25:54.796 [http-nio-8080-exec-2] INFO  c.h.h.m.auth.service.AuthService - Login attempt for username: doc1
+2026-02-25 12:25:55.314 [http-nio-8080-exec-2] INFO  c.h.h.m.auth.service.AuthService - Login successful for username: doc1
+2026-02-25 12:26:33.921 [http-nio-8080-exec-5] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 12:26:33.925 [http-nio-8080-exec-5] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 12:26:33.928 [http-nio-8080-exec-5] INFO  c.h.h.m.a.controller.AuthController - Login request received for username: doc1
+2026-02-25 12:26:33.928 [http-nio-8080-exec-5] INFO  c.h.h.m.auth.service.AuthService - Login attempt for username: doc1
+2026-02-25 12:26:34.044 [http-nio-8080-exec-5] INFO  c.h.h.m.auth.service.AuthService - Login successful for username: doc1
+2026-02-25 12:59:11.573 [http-nio-8080-exec-2] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 12:59:11.594 [http-nio-8080-exec-2] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 12:59:11.632 [http-nio-8080-exec-2] INFO  c.h.h.m.a.controller.AuthController - Login request received for username: admin
+2026-02-25 12:59:11.632 [http-nio-8080-exec-2] INFO  c.h.h.m.auth.service.AuthService - Login attempt for username: admin
+2026-02-25 12:59:11.825 [http-nio-8080-exec-2] INFO  c.h.h.m.auth.service.AuthService - Login successful for username: admin
+2026-02-25 12:59:18.846 [http-nio-8080-exec-8] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 12:59:18.846 [http-nio-8080-exec-8] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 12:59:18.877 [http-nio-8080-exec-5] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 12:59:18.877 [http-nio-8080-exec-5] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:08:39.685 [http-nio-8080-exec-1] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:08:39.686 [http-nio-8080-exec-1] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:08:39.700 [http-nio-8080-exec-5] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:08:39.701 [http-nio-8080-exec-5] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:09:24.839 [http-nio-8080-exec-3] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 13:09:24.844 [http-nio-8080-exec-3] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 13:09:24.857 [http-nio-8080-exec-3] INFO  c.h.h.m.a.controller.AuthController - Login request received for username: admin
+2026-02-25 13:09:24.857 [http-nio-8080-exec-3] INFO  c.h.h.m.auth.service.AuthService - Login attempt for username: admin
+2026-02-25 13:09:24.991 [http-nio-8080-exec-3] INFO  c.h.h.m.auth.service.AuthService - Login successful for username: admin
+2026-02-25 13:09:30.171 [http-nio-8080-exec-8] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:09:30.175 [http-nio-8080-exec-8] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:09:30.194 [http-nio-8080-exec-6] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:09:30.195 [http-nio-8080-exec-6] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:12:16.685 [http-nio-8080-exec-9] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/appointments/available-slots
+2026-02-25 13:12:16.687 [http-nio-8080-exec-9] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/appointments/available-slots
+2026-02-25 13:16:18.921 [http-nio-8080-exec-4] INFO  c.h.h.m.a.service.AppointmentService - Booking appointment for patient: 5 with doctor: 1
+2026-02-25 13:16:19.062 [http-nio-8080-exec-4] INFO  c.h.h.m.a.service.AppointmentService - Appointment booked successfully: 5
+2026-02-25 13:16:42.730 [http-nio-8080-exec-3] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:16:42.730 [http-nio-8080-exec-3] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:16:42.765 [http-nio-8080-exec-5] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:16:42.765 [http-nio-8080-exec-5] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:17:22.773 [http-nio-8080-exec-10] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:17:22.780 [http-nio-8080-exec-10] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:17:22.790 [http-nio-8080-exec-4] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:17:22.790 [http-nio-8080-exec-4] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:17:49.016 [http-nio-8080-exec-7] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/appointments/available-slots
+2026-02-25 13:17:49.016 [http-nio-8080-exec-7] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/appointments/available-slots
+2026-02-25 13:18:08.183 [http-nio-8080-exec-9] INFO  c.h.h.m.a.service.AppointmentService - Booking appointment for patient: 5 with doctor: 2
+2026-02-25 13:18:08.200 [http-nio-8080-exec-9] INFO  c.h.h.m.a.service.AppointmentService - Appointment booked successfully: 6
+2026-02-25 13:18:23.910 [http-nio-8080-exec-2] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:18:23.910 [http-nio-8080-exec-2] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:18:23.919 [http-nio-8080-exec-10] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:18:23.920 [http-nio-8080-exec-10] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:18:53.905 [http-nio-8080-exec-1] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/appointments/available-slots
+2026-02-25 13:18:53.906 [http-nio-8080-exec-1] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/appointments/available-slots
+2026-02-25 13:19:29.244 [http-nio-8080-exec-10] INFO  c.h.h.m.a.service.AppointmentService - Booking appointment for patient: 5 with doctor: 2
+2026-02-25 13:19:29.268 [http-nio-8080-exec-10] INFO  c.h.h.m.a.service.AppointmentService - Appointment booked successfully: 7
+2026-02-25 13:19:33.671 [http-nio-8080-exec-4] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:19:33.672 [http-nio-8080-exec-4] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:19:33.684 [http-nio-8080-exec-5] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:19:33.685 [http-nio-8080-exec-5] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:19:54.065 [http-nio-8080-exec-9] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/appointments/available-slots
+2026-02-25 13:19:54.066 [http-nio-8080-exec-9] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/appointments/available-slots
+2026-02-25 13:20:44.898 [http-nio-8080-exec-5] INFO  c.h.h.m.a.service.AppointmentService - Booking appointment for patient: 5 with doctor: 2
+2026-02-25 13:20:44.915 [http-nio-8080-exec-5] INFO  c.h.h.m.a.service.AppointmentService - Appointment booked successfully: 8
+2026-02-25 13:20:51.421 [http-nio-8080-exec-8] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:20:51.422 [http-nio-8080-exec-8] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:20:51.435 [http-nio-8080-exec-3] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:20:51.437 [http-nio-8080-exec-3] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:21:33.661 [http-nio-8080-exec-2] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:21:33.662 [http-nio-8080-exec-2] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:21:33.674 [http-nio-8080-exec-10] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:21:33.678 [http-nio-8080-exec-10] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:21:56.771 [http-nio-8080-exec-8] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: DELETE /api/appointments/2
+2026-02-25 13:21:56.772 [http-nio-8080-exec-8] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: DELETE /api/appointments/2
+2026-02-25 13:21:56.797 [http-nio-8080-exec-8] INFO  c.h.h.m.a.service.AppointmentService - Appointment cancelled: 2
+2026-02-25 13:21:56.814 [http-nio-8080-exec-3] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:21:56.815 [http-nio-8080-exec-3] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:22:42.244 [http-nio-8080-exec-7] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 13:22:42.245 [http-nio-8080-exec-7] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 13:22:42.250 [http-nio-8080-exec-7] INFO  c.h.h.m.a.controller.AuthController - Login request received for username: admin
+2026-02-25 13:22:42.251 [http-nio-8080-exec-7] INFO  c.h.h.m.auth.service.AuthService - Login attempt for username: admin
+2026-02-25 13:22:42.368 [http-nio-8080-exec-7] INFO  c.h.h.m.auth.service.AuthService - Login successful for username: admin
+2026-02-25 13:22:53.616 [http-nio-8080-exec-8] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:22:53.619 [http-nio-8080-exec-8] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:22:53.629 [http-nio-8080-exec-10] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:22:53.630 [http-nio-8080-exec-10] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:31:51.551 [http-nio-8080-exec-10] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:31:51.552 [http-nio-8080-exec-10] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:31:51.562 [http-nio-8080-exec-8] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:31:51.562 [http-nio-8080-exec-8] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:31:59.316 [http-nio-8080-exec-1] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:31:59.316 [http-nio-8080-exec-1] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:31:59.325 [http-nio-8080-exec-3] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:31:59.326 [http-nio-8080-exec-3] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/data-fix/test-appointments
+2026-02-25 13:42:13.719 [http-nio-8080-exec-6] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 13:42:13.720 [http-nio-8080-exec-6] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: POST /api/auth/login
+2026-02-25 13:42:13.729 [http-nio-8080-exec-6] INFO  c.h.h.m.a.controller.AuthController - Login request received for username: doc1
+2026-02-25 13:42:13.730 [http-nio-8080-exec-6] INFO  c.h.h.m.auth.service.AuthService - Login attempt for username: doc1
+2026-02-25 13:42:13.860 [http-nio-8080-exec-6] INFO  c.h.h.m.auth.service.AuthService - Login successful for username: doc1
+2026-02-25 13:42:37.603 [http-nio-8080-exec-6] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/appointments/doctor/1
+2026-02-25 13:42:37.603 [http-nio-8080-exec-6] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/appointments/doctor/1
+2026-02-25 13:42:37.623 [http-nio-8080-exec-6] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'date' for method parameter type LocalDate is not present]
+2026-02-25 13:42:49.719 [http-nio-8080-exec-5] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/appointments/doctor/1
+2026-02-25 13:42:49.720 [http-nio-8080-exec-5] INFO  c.h.h.c.s.JwtAuthenticationFilter - Skipping JWT filter for: GET /api/appointments/doctor/1
+2026-02-25 13:42:49.723 [http-nio-8080-exec-5] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'date' for method parameter type LocalDate is not present]
